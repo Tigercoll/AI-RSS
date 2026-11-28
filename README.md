@@ -5,43 +5,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/11/28 23:17:30
+🕒 最后自动更新时间：2026/11/29 07:28:37
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
-来源: Hugging Face Blog | 时间: 2026/11/27 08:00:00
-
----
-
-### 📢 [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
-来源: Hugging Face Blog | 时间: 2026/11/26 19:37:17
-
----
-
-### 📢 [The Agent Lake](https://www.langchain.com/blog/the-agent-lake)
-来源: LangChain Blog | 时间: 2026/11/26 18:21:47
-
----
-
-### 📢 [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)
-来源: Hugging Face Blog | 时间: 2026/11/26 08:00:00
-
----
-
-### 📢 [Where scientists draw the line on AI agents](https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents)
-来源: Hugging Face Blog | 时间: 2026/11/26 02:52:55
-
----
-
-### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
-来源: LangChain Blog | 时间: 2026/11/25 18:04:11
-
----
-
 ### 📢 [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)
 来源: Google DeepMind | 时间: 2026/11/24 21:07:53
 
@@ -57,33 +27,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/)
-来源: AWS ML Blog | 时间: 2026/11/24 13:01:14
-
----
-
 ### 📢 [How Intentful uses dots to make more time for growth](https://openai.com/business/customer-stories/intentful-dots)
 来源: OpenAI | 时间: 2026/11/24 08:00:00
 
 ---
 
-### 📢 [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood)
+### 📢 [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)
 来源: OpenAI | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration](https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Announcing vLLM-GR: Efficient Inference for Generative Recommendation](https://vllm.ai/blog/2026-11-24-vllm-gr-announcement)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [OCR for Forms: Why Templates Fail and What Works](https://www.llamaindex.ai/blog/ocr-for-forms)
-来源: LlamaIndex Blog | 时间: 2026/11/24 08:00:00
 
 ---
 
@@ -92,23 +42,33 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How to build a knowledge factory for AI agents](https://www.langchain.com/blog/knowledge-factory)
-来源: LangChain Blog | 时间: 2026/11/23 19:15:09
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/11/20 08:00:00
 
 ---
 
-### 📢 [LangChain Raises $300M Series C at $3B Valuation](https://www.langchain.com/blog/series-c)
-来源: LangChain Blog | 时间: 2026/11/23 19:15:09
+### 📢 [Introducing Gemini 4 Hydrogen](https://deepmind.google/blog/introducing-gemini-4-hydrogen/)
+来源: Google DeepMind | 时间: 2026/11/13 02:00:50
 
 ---
 
-### 📢 [Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)
-来源: vLLM Blog | 时间: 2026/11/23 08:00:00
+### 📢 [AlphaGenome 2: Deciphering how cells read DNA to better understand disease](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/)
+来源: Google DeepMind | 时间: 2026/11/11 23:00:15
 
 ---
 
-### 📢 [Introducing OCRia-nano-1 – LlamaIndex](https://www.llamaindex.ai/blog/introducing-ocria-nano-1)
-来源: LlamaIndex Blog | 时间: 2026/11/23 08:00:00
+### 📢 [Investing in the public benefit](https://www.anthropic.com/news/public-benefit-fund)
+来源: Anthropic News | 时间: 2026/10/18 08:00:00
+
+---
+
+### 📢 [Features](https://www.anthropic.com/news/features)
+来源: Anthropic News | 时间: 2026/9/21 08:00:00
+
+---
+
+### 📢 [S1 Sec](https://www.anthropic.com/news/s1-sec)
+来源: Anthropic News | 时间: 未知时间
 
 ---
 <!-- END_LIVE_FEEDS -->
