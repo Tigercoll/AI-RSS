@@ -5,13 +5,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/11/28 11:10:31
+🕒 最后自动更新时间：2026/11/28 23:17:30
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
+来源: Hugging Face Blog | 时间: 2026/11/27 08:00:00
+
+---
+
 ### 📢 [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
 来源: Hugging Face Blog | 时间: 2026/11/26 19:37:17
 
@@ -22,43 +27,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)
-来源: Hugging Face Blog | 时间: 2026/11/26 13:05:36
-
----
-
 ### 📢 [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)
 来源: Hugging Face Blog | 时间: 2026/11/26 08:00:00
 
 ---
 
-### 📢 [How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/)
-来源: NVIDIA Developer Blog | 时间: 2026/11/26 03:55:58
-
----
-
-### 📢 [An Indic Voice Agent with CUGA](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga)
-来源: Hugging Face Blog | 时间: 2026/11/25 18:22:09
+### 📢 [Where scientists draw the line on AI agents](https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents)
+来源: Hugging Face Blog | 时间: 2026/11/26 02:52:55
 
 ---
 
 ### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
 来源: LangChain Blog | 时间: 2026/11/25 18:04:11
-
----
-
-### 📢 [What’s New for Game Developers: AI Animation and RTX Tools](https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/)
-来源: NVIDIA Developer Blog | 时间: 2026/11/25 06:21:40
-
----
-
-### 📢 [How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/)
-来源: NVIDIA Developer Blog | 时间: 2026/11/25 02:44:13
-
----
-
-### 📢 [Prepare Market Data for Forecasting with NVIDIA Megatron Core](https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/)
-来源: NVIDIA Developer Blog | 时间: 2026/11/25 01:19:53
 
 ---
 
@@ -87,7 +67,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)
+### 📢 [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood)
 来源: OpenAI | 时间: 2026/11/24 08:00:00
 
 ---
@@ -102,6 +82,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [OCR for Forms: Why Templates Fail and What Works](https://www.llamaindex.ai/blog/ocr-for-forms)
+来源: LlamaIndex Blog | 时间: 2026/11/24 08:00:00
+
+---
+
 ### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
 来源: Google DeepMind | 时间: 2026/11/24 00:59:40
 
@@ -109,6 +94,21 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [How to build a knowledge factory for AI agents](https://www.langchain.com/blog/knowledge-factory)
 来源: LangChain Blog | 时间: 2026/11/23 19:15:09
+
+---
+
+### 📢 [LangChain Raises $300M Series C at $3B Valuation](https://www.langchain.com/blog/series-c)
+来源: LangChain Blog | 时间: 2026/11/23 19:15:09
+
+---
+
+### 📢 [Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)
+来源: vLLM Blog | 时间: 2026/11/23 08:00:00
+
+---
+
+### 📢 [Introducing OCRia-nano-1 – LlamaIndex](https://www.llamaindex.ai/blog/introducing-ocria-nano-1)
+来源: LlamaIndex Blog | 时间: 2026/11/23 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
