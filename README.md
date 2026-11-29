@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/11/30 01:30:53
+🕒 最后自动更新时间：2026/11/30 07:49:27
 
 ---
 
@@ -19,6 +19,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [The Agent Lake](https://www.langchain.com/blog/the-agent-lake)
 来源: LangChain Blog | 时间: 2026/11/26 18:21:47
+
+---
+
+### 📢 [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)
+来源: Hugging Face Blog | 时间: 2026/11/26 13:05:36
 
 ---
 
@@ -37,13 +42,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [An Indic Voice Agent with CUGA](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga)
-来源: Hugging Face Blog | 时间: 2026/11/25 18:22:09
+### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
+来源: LangChain Blog | 时间: 2026/11/25 18:04:11
 
 ---
 
-### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
-来源: LangChain Blog | 时间: 2026/11/25 18:04:11
+### 📢 [Standard builds for existing Pro teams have moved to usage-based billing](https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing)
+来源: Vercel AI SDK | 时间: 2026/11/25 16:00:00
+
+---
+
+### 📢 [Workflow is 10x faster, again](https://vercel.com/changelog/workflows-speculative-execution)
+来源: Vercel AI SDK | 时间: 2026/11/25 08:00:00
 
 ---
 
@@ -77,8 +87,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [AWS PrivateLink endpoints are now available on Secure Compute](https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute)
+来源: Vercel AI SDK | 时间: 2026/11/24 17:54:00
+
+---
+
 ### 📢 [Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/)
 来源: AWS ML Blog | 时间: 2026/11/24 13:01:14
+
+---
+
+### 📢 [Flags SDK now works on Vercel without FLAGS_SECRET](https://vercel.com/changelog/flags-sdk-now-works-on-vercel-without-flags-secret)
+来源: Vercel AI SDK | 时间: 2026/11/24 13:00:00
 
 ---
 
@@ -89,26 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)
 来源: OpenAI | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration](https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Announcing vLLM-GR: Efficient Inference for Generative Recommendation](https://vllm.ai/blog/2026-11-24-vllm-gr-announcement)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
-来源: Google DeepMind | 时间: 2026/11/24 00:59:40
-
----
-
-### 📢 [How to build a knowledge factory for AI agents](https://www.langchain.com/blog/knowledge-factory)
-来源: LangChain Blog | 时间: 2026/11/23 19:15:09
 
 ---
 <!-- END_LIVE_FEEDS -->
