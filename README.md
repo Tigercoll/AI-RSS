@@ -5,20 +5,95 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/11/30 15:07:53
+🕒 最后自动更新时间：2026/12/1 06:10:15
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
+来源: AWS ML Blog | 时间: 2026/12/1 02:55:54
+
+---
+
+### 📢 [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/1 01:48:41
+
+---
+
+### 📢 [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)
+来源: Hugging Face Blog | 时间: 2026/12/1 00:17:39
+
+---
+
+### 📢 [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
+来源: Hugging Face Blog | 时间: 2026/11/30 21:56:10
+
+---
+
+### 📢 [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
+来源: OpenAI | 时间: 2026/11/30 16:00:00
+
+---
+
+### 📢 [Agents can now investigate and manage Vercel Firewall from the CLI](https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli)
+来源: Vercel AI SDK | 时间: 2026/11/30 13:00:00
+
+---
+
+### 📢 [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future)
+来源: OpenAI | 时间: 2026/11/30 08:00:00
+
+---
+
+### 📢 [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots)
+来源: OpenAI | 时间: 2026/11/30 08:00:00
+
+---
+
+### 📢 [Step 5 now available on AI Gateway](https://vercel.com/changelog/step-5-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/11/30 08:00:00
+
+---
+
+### 📢 [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
+来源: Hugging Face Blog | 时间: 2026/11/27 08:00:00
+
+---
+
+### 📢 [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
+来源: Hugging Face Blog | 时间: 2026/11/26 19:37:17
+
+---
+
 ### 📢 [The Agent Lake](https://www.langchain.com/blog/the-agent-lake)
 来源: LangChain Blog | 时间: 2026/11/26 18:21:47
 
 ---
 
+### 📢 [How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/)
+来源: NVIDIA Developer Blog | 时间: 2026/11/26 03:55:58
+
+---
+
 ### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
 来源: LangChain Blog | 时间: 2026/11/25 18:04:11
+
+---
+
+### 📢 [Standard builds for existing Pro teams have moved to usage-based billing](https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing)
+来源: Vercel AI SDK | 时间: 2026/11/25 16:00:00
+
+---
+
+### 📢 [How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/)
+来源: NVIDIA Developer Blog | 时间: 2026/11/25 02:44:13
+
+---
+
+### 📢 [Prepare Market Data for Forecasting with NVIDIA Megatron Core](https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/)
+来源: NVIDIA Developer Blog | 时间: 2026/11/25 01:19:53
 
 ---
 
@@ -32,83 +107,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Searching for distant planets with Astra](https://openai.com/index/searching-for-distant-planets-with-astra)
-来源: OpenAI | 时间: 2026/11/24 19:00:00
-
----
-
 ### 📢 [Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/)
 来源: AWS ML Blog | 时间: 2026/11/24 13:01:14
-
----
-
-### 📢 [How Intentful uses dots to make more time for growth](https://openai.com/business/customer-stories/intentful-dots)
-来源: OpenAI | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)
-来源: OpenAI | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration](https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Announcing vLLM-GR: Efficient Inference for Generative Recommendation](https://vllm.ai/blog/2026-11-24-vllm-gr-announcement)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [OCR for Forms: Why Templates Fail and What Works](https://www.llamaindex.ai/blog/ocr-for-forms)
-来源: LlamaIndex Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
-来源: Google DeepMind | 时间: 2026/11/24 00:59:40
-
----
-
-### 📢 [How to build a knowledge factory for AI agents](https://www.langchain.com/blog/knowledge-factory)
-来源: LangChain Blog | 时间: 2026/11/23 19:15:09
-
----
-
-### 📢 [LangChain Raises $300M Series C at $3B Valuation](https://www.langchain.com/blog/series-c)
-来源: LangChain Blog | 时间: 2026/11/23 19:15:09
-
----
-
-### 📢 [Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)
-来源: vLLM Blog | 时间: 2026/11/23 08:00:00
-
----
-
-### 📢 [Introducing OCRia-nano-1 – LlamaIndex](https://www.llamaindex.ai/blog/introducing-ocria-nano-1)
-来源: LlamaIndex Blog | 时间: 2026/11/23 08:00:00
-
----
-
-### 📢 [Meta ads is now available in AWS Quick](https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/)
-来源: AWS ML Blog | 时间: 2026/11/22 09:59:13
-
----
-
-### 📢 [New in AWS Quick: More capable flows, an updated web experience, and agents that work together](https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/)
-来源: AWS ML Blog | 时间: 2026/11/21 09:06:42
-
----
-
-### 📢 [Cut self-hosted LLM cost and latency with the distributed KV caching agent skill](https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/)
-来源: AWS ML Blog | 时间: 2026/11/21 08:14:26
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/11/20 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
