@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/1 06:10:15
+🕒 最后自动更新时间：2026/12/1 23:05:34
 
 ---
 
@@ -27,6 +27,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+来源: Hugging Face Blog | 时间: 2026/11/30 23:10:01
+
+---
+
 ### 📢 [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
 来源: Hugging Face Blog | 时间: 2026/11/30 21:56:10
 
@@ -34,11 +39,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
 来源: OpenAI | 时间: 2026/11/30 16:00:00
-
----
-
-### 📢 [Agents can now investigate and manage Vercel Firewall from the CLI](https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli)
-来源: Vercel AI SDK | 时间: 2026/11/30 13:00:00
 
 ---
 
@@ -52,8 +52,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Step 5 now available on AI Gateway](https://vercel.com/changelog/step-5-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/11/30 08:00:00
+### 📢 [Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2](https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2)
+来源: vLLM Blog | 时间: 2026/11/30 08:00:00
 
 ---
 
@@ -62,28 +62,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
-来源: Hugging Face Blog | 时间: 2026/11/26 19:37:17
-
----
-
-### 📢 [The Agent Lake](https://www.langchain.com/blog/the-agent-lake)
-来源: LangChain Blog | 时间: 2026/11/26 18:21:47
-
----
-
 ### 📢 [How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/)
 来源: NVIDIA Developer Blog | 时间: 2026/11/26 03:55:58
-
----
-
-### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
-来源: LangChain Blog | 时间: 2026/11/25 18:04:11
-
----
-
-### 📢 [Standard builds for existing Pro teams have moved to usage-based billing](https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing)
-来源: Vercel AI SDK | 时间: 2026/11/25 16:00:00
 
 ---
 
@@ -109,6 +89,26 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/)
 来源: AWS ML Blog | 时间: 2026/11/24 13:01:14
+
+---
+
+### 📢 [vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration](https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview)
+来源: vLLM Blog | 时间: 2026/11/24 08:00:00
+
+---
+
+### 📢 [Announcing vLLM-GR: Efficient Inference for Generative Recommendation](https://vllm.ai/blog/2026-11-24-vllm-gr-announcement)
+来源: vLLM Blog | 时间: 2026/11/24 08:00:00
+
+---
+
+### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
+来源: Google DeepMind | 时间: 2026/11/24 00:59:40
+
+---
+
+### 📢 [Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)
+来源: vLLM Blog | 时间: 2026/11/23 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
