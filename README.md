@@ -5,25 +5,65 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/1 23:05:34
+🕒 最后自动更新时间：2026/12/2 22:58:25
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/2 06:38:11
+
+---
+
+### 📢 [Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/2 06:06:04
+
+---
+
+### 📢 [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/2 03:58:10
+
+---
+
+### 📢 [NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks](https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/2 03:08:45
+
+---
+
+### 📢 [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
+来源: Google DeepMind | 时间: 2026/12/2 00:58:29
+
+---
+
+### 📢 [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
+来源: OpenAI | 时间: 2026/12/2 00:30:00
+
+---
+
+### 📢 [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2)
+来源: Hugging Face Blog | 时间: 2026/12/1 23:56:55
+
+---
+
+### 📢 [Day 0 support for Amazon Ergo on vLLM](https://vllm.ai/blog/2026-12-01-amazon-ergo)
+来源: vLLM Blog | 时间: 2026/12/1 08:00:00
+
+---
+
+### 📢 [Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding)
+来源: vLLM Blog | 时间: 2026/12/1 08:00:00
+
+---
+
+### 📢 [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+来源: Hugging Face Blog | 时间: 2026/12/1 06:15:02
+
+---
+
 ### 📢 [Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
 来源: AWS ML Blog | 时间: 2026/12/1 02:55:54
-
----
-
-### 📢 [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/1 01:48:41
-
----
-
-### 📢 [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)
-来源: Hugging Face Blog | 时间: 2026/12/1 00:17:39
 
 ---
 
@@ -57,58 +97,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
-来源: Hugging Face Blog | 时间: 2026/11/27 08:00:00
+### 📢 [The Agent Lake](https://www.langchain.com/blog/the-agent-lake)
+来源: LangChain Blog | 时间: 2026/11/26 18:21:47
 
 ---
 
-### 📢 [How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/)
-来源: NVIDIA Developer Blog | 时间: 2026/11/26 03:55:58
-
----
-
-### 📢 [How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/)
-来源: NVIDIA Developer Blog | 时间: 2026/11/25 02:44:13
-
----
-
-### 📢 [Prepare Market Data for Forecasting with NVIDIA Megatron Core](https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/)
-来源: NVIDIA Developer Blog | 时间: 2026/11/25 01:19:53
+### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
+来源: LangChain Blog | 时间: 2026/11/25 18:04:11
 
 ---
 
 ### 📢 [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)
 来源: Google DeepMind | 时间: 2026/11/24 21:07:53
-
----
-
-### 📢 [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
-来源: OpenAI | 时间: 2026/11/24 21:00:00
-
----
-
-### 📢 [Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/)
-来源: AWS ML Blog | 时间: 2026/11/24 13:01:14
-
----
-
-### 📢 [vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration](https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Announcing vLLM-GR: Efficient Inference for Generative Recommendation](https://vllm.ai/blog/2026-11-24-vllm-gr-announcement)
-来源: vLLM Blog | 时间: 2026/11/24 08:00:00
-
----
-
-### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
-来源: Google DeepMind | 时间: 2026/11/24 00:59:40
-
----
-
-### 📢 [Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)
-来源: vLLM Blog | 时间: 2026/11/23 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
