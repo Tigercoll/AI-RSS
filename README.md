@@ -5,110 +5,110 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/2 22:58:25
+🕒 最后自动更新时间：2026/12/4 01:11:56
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/2 06:38:11
+### 📢 [PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026](https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/)
+来源: PyTorch Blog | 时间: 2026/12/4 01:00:20
 
 ---
 
-### 📢 [Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/2 06:06:04
+### 📢 [Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/4 00:07:19
 
 ---
 
-### 📢 [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/2 03:58:10
+### 📢 [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
+来源: Hugging Face Blog | 时间: 2026/12/3 23:55:32
 
 ---
 
-### 📢 [NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks](https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/2 03:08:45
+### 📢 [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
+来源: OpenAI | 时间: 2026/12/3 22:00:00
 
 ---
 
-### 📢 [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
-来源: Google DeepMind | 时间: 2026/12/2 00:58:29
+### 📢 [Builds now initialize up to 14s faster](https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster)
+来源: Vercel AI SDK | 时间: 2026/12/3 19:52:44
 
 ---
 
-### 📢 [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
-来源: OpenAI | 时间: 2026/12/2 00:30:00
+### 📢 [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog)
+来源: Hugging Face Blog | 时间: 2026/12/3 13:01:31
 
 ---
 
-### 📢 [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2)
-来源: Hugging Face Blog | 时间: 2026/12/1 23:56:55
+### 📢 [General VLMs vs. Specialized Parsers for Document Parsing](https://www.llamaindex.ai/blog/the-frontier-of-document-parsing)
+来源: LlamaIndex Blog | 时间: 2026/12/3 08:00:00
 
 ---
 
-### 📢 [Day 0 support for Amazon Ergo on vLLM](https://vllm.ai/blog/2026-12-01-amazon-ergo)
-来源: vLLM Blog | 时间: 2026/12/1 08:00:00
+### 📢 [MiniMax M4 now available on AI Gateway](https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/3 08:00:00
 
 ---
 
-### 📢 [Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding)
-来源: vLLM Blog | 时间: 2026/12/1 08:00:00
+### 📢 [Evaluating OpenWiki with WikiBench](https://www.langchain.com/blog/evaluating-openwiki-with-wikibench)
+来源: LangChain Blog | 时间: 2026/12/3 04:32:23
 
 ---
 
-### 📢 [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
-来源: Hugging Face Blog | 时间: 2026/12/1 06:15:02
+### 📢 [Fine-tuning an open model on our docs agent's traces](https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces)
+来源: LangChain Blog | 时间: 2026/12/3 04:31:18
 
 ---
 
-### 📢 [Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
-来源: AWS ML Blog | 时间: 2026/12/1 02:55:54
+### 📢 [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)
+来源: OpenAI | 时间: 2026/12/3 04:00:00
 
 ---
 
-### 📢 [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
-来源: Hugging Face Blog | 时间: 2026/11/30 23:10:01
+### 📢 [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest)
+来源: OpenAI | 时间: 2026/12/3 04:00:00
 
 ---
 
-### 📢 [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
-来源: Hugging Face Blog | 时间: 2026/11/30 21:56:10
+### 📢 [TorchCodec 1.0: The Media Layer of PyTorch](https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/)
+来源: PyTorch Blog | 时间: 2026/12/3 03:17:45
 
 ---
 
-### 📢 [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
-来源: OpenAI | 时间: 2026/11/30 16:00:00
+### 📢 [Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX](https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/3 02:18:28
 
 ---
 
-### 📢 [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future)
-来源: OpenAI | 时间: 2026/11/30 08:00:00
+### 📢 [Vercel MCP can now run AI Gateway models](https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models)
+来源: Vercel AI SDK | 时间: 2026/12/3 01:46:00
 
 ---
 
-### 📢 [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots)
-来源: OpenAI | 时间: 2026/11/30 08:00:00
+### 📢 [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
+来源: Hugging Face Blog | 时间: 2026/12/2 23:06:47
 
 ---
 
-### 📢 [Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2](https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2)
-来源: vLLM Blog | 时间: 2026/11/30 08:00:00
+### 📢 [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership)
+来源: OpenAI | 时间: 2026/12/2 09:05:00
 
 ---
 
-### 📢 [The Agent Lake](https://www.langchain.com/blog/the-agent-lake)
-来源: LangChain Blog | 时间: 2026/11/26 18:21:47
+### 📢 [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench)
+来源: Hugging Face Blog | 时间: 2026/12/2 08:00:00
 
 ---
 
-### 📢 [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith)
-来源: LangChain Blog | 时间: 2026/11/25 18:04:11
+### 📢 [vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)
+来源: vLLM Blog | 时间: 2026/12/2 08:00:00
 
 ---
 
-### 📢 [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)
-来源: Google DeepMind | 时间: 2026/11/24 21:07:53
+### 📢 [Flint v1.1 now available on AI Gateway for free](https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free)
+来源: Vercel AI SDK | 时间: 2026/12/2 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
