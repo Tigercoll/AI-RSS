@@ -5,15 +5,25 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/5 04:31:52
+🕒 最后自动更新时间：2026/12/5 10:49:56
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/5 01:49:28
+
+---
+
 ### 📢 [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
 来源: OpenAI | 时间: 2026/12/5 00:00:00
+
+---
+
+### 📢 [Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/4 23:50:52
 
 ---
 
@@ -27,8 +37,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
-来源: Hugging Face Blog | 时间: 2026/12/4 08:00:00
+### 📢 [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
+来源: OpenAI | 时间: 2026/12/4 08:00:00
+
+---
+
+### 📢 [Qwen4-35B-A3B on vLLM: Day-0 Support](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
+来源: vLLM Blog | 时间: 2026/12/4 08:00:00
+
+---
+
+### 📢 [Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/4 02:56:16
+
+---
+
+### 📢 [How to Validate an AI Factory Software Stack Ahead of Hardware Delivery](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/4 01:56:52
 
 ---
 
@@ -42,11 +67,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
-来源: Hugging Face Blog | 时间: 2026/12/3 23:55:32
-
----
-
 ### 📢 [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
 来源: OpenAI | 时间: 2026/12/3 22:00:00
 
@@ -57,23 +77,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
-来源: OpenAI | 时间: 2026/12/3 16:00:00
-
----
-
-### 📢 [General VLMs vs. Specialized Parsers for Document Parsing](https://www.llamaindex.ai/blog/the-frontier-of-document-parsing)
-来源: LlamaIndex Blog | 时间: 2026/12/3 08:00:00
-
----
-
-### 📢 [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench)
-来源: Hugging Face Blog | 时间: 2026/12/2 08:00:00
+### 📢 [vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)
+来源: vLLM Blog | 时间: 2026/12/2 08:00:00
 
 ---
 
 ### 📢 [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
 来源: Google DeepMind | 时间: 2026/12/2 00:58:29
+
+---
+
+### 📢 [Day 0 support for Amazon Ergo on vLLM](https://vllm.ai/blog/2026-12-01-amazon-ergo)
+来源: vLLM Blog | 时间: 2026/12/1 08:00:00
+
+---
+
+### 📢 [Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding)
+来源: vLLM Blog | 时间: 2026/12/1 08:00:00
 
 ---
 
@@ -89,26 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)
 来源: Google DeepMind | 时间: 2026/11/24 21:07:53
-
----
-
-### 📢 [Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/)
-来源: AWS ML Blog | 时间: 2026/11/24 13:01:14
-
----
-
-### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
-来源: Google DeepMind | 时间: 2026/11/24 00:59:40
-
----
-
-### 📢 [Introducing OCRia-nano-1 – LlamaIndex](https://www.llamaindex.ai/blog/introducing-ocria-nano-1)
-来源: LlamaIndex Blog | 时间: 2026/11/23 08:00:00
-
----
-
-### 📢 [Meta ads is now available in AWS Quick](https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/)
-来源: AWS ML Blog | 时间: 2026/11/22 09:59:13
 
 ---
 <!-- END_LIVE_FEEDS -->
