@@ -5,13 +5,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/7 04:05:02
+🕒 最后自动更新时间：2026/12/7 10:21:58
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [The unreasonable effectiveness of ticketing systems for agents](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents)
+来源: LangChain Blog | 时间: 2026/12/7 06:21:11
+
+---
+
 ### 📢 [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
 来源: OpenAI | 时间: 2026/12/5 17:00:00
 
@@ -42,6 +47,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+来源: Hugging Face Blog | 时间: 2026/12/4 23:30:06
+
+---
+
 ### 📢 [Toward goal-oriented agent improvement with LangSmith Engine](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine)
 来源: LangChain Blog | 时间: 2026/12/4 10:38:29
 
@@ -49,11 +59,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
 来源: OpenAI | 时间: 2026/12/4 08:00:00
-
----
-
-### 📢 [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
-来源: Hugging Face Blog | 时间: 2026/12/4 08:00:00
 
 ---
 
@@ -82,23 +87,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
+来源: Hugging Face Blog | 时间: 2026/12/3 23:55:32
+
+---
+
 ### 📢 [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
 来源: OpenAI | 时间: 2026/12/3 20:00:00
 
 ---
 
-### 📢 [General VLMs vs. Specialized Parsers for Document Parsing](https://www.llamaindex.ai/blog/the-frontier-of-document-parsing)
-来源: LlamaIndex Blog | 时间: 2026/12/3 08:00:00
-
----
-
 ### 📢 [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
 来源: Hugging Face Blog | 时间: 2026/12/2 23:06:47
-
----
-
-### 📢 [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench)
-来源: Hugging Face Blog | 时间: 2026/12/2 08:00:00
 
 ---
 
