@@ -5,15 +5,45 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/7 20:54:22
+🕒 最后自动更新时间：2026/12/8 12:05:57
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/)
+来源: AWS ML Blog | 时间: 2026/12/8 05:20:42
+
+---
+
+### 📢 [High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache](https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/)
+来源: AWS ML Blog | 时间: 2026/12/8 01:08:31
+
+---
+
+### 📢 [Unify multi-service authentication for AI agents with AgentCore Gateway](https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/)
+来源: AWS ML Blog | 时间: 2026/12/8 00:54:18
+
+---
+
+### 📢 [How Commonwealth Bank of Australia built agentic data lineage](https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/)
+来源: AWS ML Blog | 时间: 2026/12/8 00:45:13
+
+---
+
 ### 📢 [The unreasonable effectiveness of ticketing systems for agents](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents)
-来源: LangChain Blog | 时间: 2026/12/7 06:21:11
+来源: LangChain Blog | 时间: 2026/12/7 20:25:44
+
+---
+
+### 📢 [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)
+来源: vLLM Blog | 时间: 2026/12/7 08:00:00
+
+---
+
+### 📢 [Evaluating Document Parsing: Edit Distance to ParseBench-2](https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse)
+来源: LlamaIndex Blog | 时间: 2026/12/7 08:00:00
 
 ---
 
@@ -32,8 +62,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Monitor AWS Quick and Kiro usage and adoption across your organization](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/)
-来源: AWS ML Blog | 时间: 2026/12/4 23:47:36
+### 📢 [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+来源: Hugging Face Blog | 时间: 2026/12/4 23:30:06
 
 ---
 
@@ -44,6 +74,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
 来源: OpenAI | 时间: 2026/12/4 08:00:00
+
+---
+
+### 📢 [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
+来源: Hugging Face Blog | 时间: 2026/12/4 08:00:00
 
 ---
 
@@ -62,53 +97,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
+来源: Hugging Face Blog | 时间: 2026/12/3 23:55:32
+
+---
+
 ### 📢 [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
 来源: OpenAI | 时间: 2026/12/3 20:00:00
 
 ---
 
-### 📢 [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog)
-来源: Hugging Face Blog | 时间: 2026/12/3 13:01:31
-
----
-
-### 📢 [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
-来源: Hugging Face Blog | 时间: 2026/12/2 23:06:47
-
----
-
-### 📢 [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench)
-来源: Hugging Face Blog | 时间: 2026/12/2 08:00:00
-
----
-
-### 📢 [vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)
-来源: vLLM Blog | 时间: 2026/12/2 08:00:00
-
----
-
-### 📢 [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
-来源: Google DeepMind | 时间: 2026/12/2 00:58:29
-
----
-
-### 📢 [Day 0 support for Amazon Ergo on vLLM](https://vllm.ai/blog/2026-12-01-amazon-ergo)
-来源: vLLM Blog | 时间: 2026/12/1 08:00:00
-
----
-
-### 📢 [Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding)
-来源: vLLM Blog | 时间: 2026/12/1 08:00:00
-
----
-
-### 📢 [Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
-来源: AWS ML Blog | 时间: 2026/12/1 02:55:54
-
----
-
-### 📢 [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)
-来源: Google DeepMind | 时间: 2026/11/24 21:07:53
+### 📢 [General VLMs vs. Specialized Parsers for Document Parsing](https://www.llamaindex.ai/blog/the-frontier-of-document-parsing)
+来源: LlamaIndex Blog | 时间: 2026/12/3 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
