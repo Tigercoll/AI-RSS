@@ -5,13 +5,48 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/8 12:05:57
+🕒 最后自动更新时间：2026/12/9 01:54:49
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/9 01:42:18
+
+---
+
+### 📢 [Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP](https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/9 01:25:01
+
+---
+
+### 📢 [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
+来源: OpenAI | 时间: 2026/12/8 13:00:00
+
+---
+
+### 📢 [Workflow SDK adds durable rate limits](https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits)
+来源: Vercel AI SDK | 时间: 2026/12/8 09:00:00
+
+---
+
+### 📢 [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
+来源: Hugging Face Blog | 时间: 2026/12/8 08:00:00
+
+---
+
+### 📢 [Muse Ember 1.1 now available on AI Gateway for free](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free)
+来源: Vercel AI SDK | 时间: 2026/12/8 08:00:00
+
+---
+
+### 📢 [Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency](https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/8 07:18:44
+
+---
+
 ### 📢 [Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/)
 来源: AWS ML Blog | 时间: 2026/12/8 05:20:42
 
@@ -37,6 +72,16 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
+来源: Hugging Face Blog | 时间: 2026/12/7 08:00:00
+
+---
+
+### 📢 [MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving](https://vllm.ai/blog/2026-12-07-mixfusion)
+来源: vLLM Blog | 时间: 2026/12/7 08:00:00
+
+---
+
 ### 📢 [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)
 来源: vLLM Blog | 时间: 2026/12/7 08:00:00
 
@@ -57,58 +102,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
-来源: OpenAI | 时间: 2026/12/5 00:00:00
+### 📢 [Amazon Ergo 1.0 is now available in Token Pass](https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass)
+来源: Vercel AI SDK | 时间: 2026/12/5 05:22:00
 
 ---
 
-### 📢 [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
-来源: Hugging Face Blog | 时间: 2026/12/4 23:30:06
-
----
-
-### 📢 [Toward goal-oriented agent improvement with LangSmith Engine](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine)
-来源: LangChain Blog | 时间: 2026/12/4 10:38:29
-
----
-
-### 📢 [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
-来源: OpenAI | 时间: 2026/12/4 08:00:00
-
----
-
-### 📢 [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
-来源: Hugging Face Blog | 时间: 2026/12/4 08:00:00
-
----
-
-### 📢 [Qwen4-35B-A3B on vLLM: Day-0 Support](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
-来源: vLLM Blog | 时间: 2026/12/4 08:00:00
-
----
-
-### 📢 [Fine-tuning an open model on our docs agent's traces](https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces)
-来源: LangChain Blog | 时间: 2026/12/4 00:34:26
-
----
-
-### 📢 [Evaluating OpenWiki with WikiBench](https://www.langchain.com/blog/evaluating-openwiki-with-wikibench)
-来源: LangChain Blog | 时间: 2026/12/4 00:34:26
-
----
-
-### 📢 [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
-来源: Hugging Face Blog | 时间: 2026/12/3 23:55:32
-
----
-
-### 📢 [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
-来源: OpenAI | 时间: 2026/12/3 20:00:00
-
----
-
-### 📢 [General VLMs vs. Specialized Parsers for Document Parsing](https://www.llamaindex.ai/blog/the-frontier-of-document-parsing)
-来源: LlamaIndex Blog | 时间: 2026/12/3 08:00:00
+### 📢 [How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/5 01:49:28
 
 ---
 <!-- END_LIVE_FEEDS -->
