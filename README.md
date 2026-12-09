@@ -5,13 +5,38 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/9 11:27:18
+🕒 最后自动更新时间：2026/12/10 04:15:57
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Enable safe agentic payments through your agent with AgentCore payments](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/)
+来源: AWS ML Blog | 时间: 2026/12/10 01:59:42
+
+---
+
+### 📢 [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/)
+来源: AWS ML Blog | 时间: 2026/12/10 01:59:36
+
+---
+
+### 📢 [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+来源: Hugging Face Blog | 时间: 2026/12/10 01:04:49
+
+---
+
+### 📢 [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
+来源: OpenAI | 时间: 2026/12/10 00:00:00
+
+---
+
+### 📢 [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
+来源: Hugging Face Blog | 时间: 2026/12/9 08:00:00
+
+---
+
 ### 📢 [Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/)
 来源: AWS ML Blog | 时间: 2026/12/9 05:36:23
 
@@ -27,53 +52,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/)
-来源: AWS ML Blog | 时间: 2026/12/9 03:52:51
-
----
-
-### 📢 [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/9 03:47:53
-
----
-
-### 📢 [" name="description"/><meta content=](https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith)
-来源: LangChain Blog | 时间: 2026/12/9 03:32:12
-
----
-
-### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/9 03:24:53
-
----
-
-### 📢 [Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/)
-来源: AWS ML Blog | 时间: 2026/12/9 03:17:05
-
----
-
-### 📢 [Toward goal-oriented agent improvement with LangSmith Engine](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine)
-来源: LangChain Blog | 时间: 2026/12/9 02:51:20
-
----
-
-### 📢 [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/9 02:23:10
-
----
-
-### 📢 [LangSmith Tool Gateway: Secure, governed tool use for agents](https://www.langchain.com/blog/langsmith-tool-gateway)
-来源: LangChain Blog | 时间: 2026/12/9 02:13:03
-
----
-
 ### 📢 [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 来源: OpenAI | 时间: 2026/12/9 02:00:00
-
----
-
-### 📢 [Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP](https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/9 01:25:01
 
 ---
 
@@ -87,13 +67,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency](https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/8 07:18:44
-
----
-
-### 📢 [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
-来源: Hugging Face Blog | 时间: 2026/12/7 08:00:00
+### 📢 [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
+来源: Hugging Face Blog | 时间: 2026/12/8 08:00:00
 
 ---
 
@@ -107,8 +82,33 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Evaluating Document Parsing: Edit Distance to ParseBench-2](https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse)
-来源: LlamaIndex Blog | 时间: 2026/12/7 08:00:00
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/5 08:00:00
+
+---
+
+### 📢 [Qwen4-35B-A3B on vLLM: Day-0 Support](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
+来源: vLLM Blog | 时间: 2026/12/4 08:00:00
+
+---
+
+### 📢 [vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)
+来源: vLLM Blog | 时间: 2026/12/2 08:00:00
+
+---
+
+### 📢 [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
+来源: Google DeepMind | 时间: 2026/12/2 00:58:29
+
+---
+
+### 📢 [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)
+来源: Google DeepMind | 时间: 2026/11/24 21:07:53
+
+---
+
+### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
+来源: Google DeepMind | 时间: 2026/11/24 00:59:40
 
 ---
 <!-- END_LIVE_FEEDS -->
