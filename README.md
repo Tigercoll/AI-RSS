@@ -5,15 +5,70 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/9 01:54:49
+🕒 最后自动更新时间：2026/12/9 11:27:18
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/)
+来源: AWS ML Blog | 时间: 2026/12/9 05:36:23
+
+---
+
+### 📢 [Get transcripts in seconds with the new Amazon Transcribe synchronous API](https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/)
+来源: AWS ML Blog | 时间: 2026/12/9 05:31:51
+
+---
+
+### 📢 [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
+来源: Hugging Face Blog | 时间: 2026/12/9 04:06:21
+
+---
+
+### 📢 [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/)
+来源: AWS ML Blog | 时间: 2026/12/9 03:52:51
+
+---
+
+### 📢 [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/9 03:47:53
+
+---
+
+### 📢 [" name="description"/><meta content=](https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith)
+来源: LangChain Blog | 时间: 2026/12/9 03:32:12
+
+---
+
 ### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/9 01:42:18
+来源: LangChain Blog | 时间: 2026/12/9 03:24:53
+
+---
+
+### 📢 [Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/)
+来源: AWS ML Blog | 时间: 2026/12/9 03:17:05
+
+---
+
+### 📢 [Toward goal-oriented agent improvement with LangSmith Engine](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine)
+来源: LangChain Blog | 时间: 2026/12/9 02:51:20
+
+---
+
+### 📢 [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/9 02:23:10
+
+---
+
+### 📢 [LangSmith Tool Gateway: Secure, governed tool use for agents](https://www.langchain.com/blog/langsmith-tool-gateway)
+来源: LangChain Blog | 时间: 2026/12/9 02:13:03
+
+---
+
+### 📢 [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
+来源: OpenAI | 时间: 2026/12/9 02:00:00
 
 ---
 
@@ -22,53 +77,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
+来源: OpenAI | 时间: 2026/12/8 16:00:00
+
+---
+
 ### 📢 [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
 来源: OpenAI | 时间: 2026/12/8 13:00:00
 
 ---
 
-### 📢 [Workflow SDK adds durable rate limits](https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits)
-来源: Vercel AI SDK | 时间: 2026/12/8 09:00:00
-
----
-
-### 📢 [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
-来源: Hugging Face Blog | 时间: 2026/12/8 08:00:00
-
----
-
-### 📢 [Muse Ember 1.1 now available on AI Gateway for free](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free)
-来源: Vercel AI SDK | 时间: 2026/12/8 08:00:00
-
----
-
 ### 📢 [Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency](https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/)
 来源: NVIDIA Developer Blog | 时间: 2026/12/8 07:18:44
-
----
-
-### 📢 [Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/)
-来源: AWS ML Blog | 时间: 2026/12/8 05:20:42
-
----
-
-### 📢 [High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache](https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/)
-来源: AWS ML Blog | 时间: 2026/12/8 01:08:31
-
----
-
-### 📢 [Unify multi-service authentication for AI agents with AgentCore Gateway](https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/)
-来源: AWS ML Blog | 时间: 2026/12/8 00:54:18
-
----
-
-### 📢 [How Commonwealth Bank of Australia built agentic data lineage](https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/)
-来源: AWS ML Blog | 时间: 2026/12/8 00:45:13
-
----
-
-### 📢 [The unreasonable effectiveness of ticketing systems for agents](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents)
-来源: LangChain Blog | 时间: 2026/12/7 20:25:44
 
 ---
 
@@ -89,26 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Evaluating Document Parsing: Edit Distance to ParseBench-2](https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse)
 来源: LlamaIndex Blog | 时间: 2026/12/7 08:00:00
-
----
-
-### 📢 [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
-来源: OpenAI | 时间: 2026/12/5 17:00:00
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/5 08:00:00
-
----
-
-### 📢 [Amazon Ergo 1.0 is now available in Token Pass](https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass)
-来源: Vercel AI SDK | 时间: 2026/12/5 05:22:00
-
----
-
-### 📢 [How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/5 01:49:28
 
 ---
 <!-- END_LIVE_FEEDS -->
