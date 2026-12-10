@@ -5,13 +5,33 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/10 04:15:57
+🕒 最后自动更新时间：2026/12/10 17:16:13
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Solve NCCL Communication Issues Faster with Runtime Diagnostics](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/10 10:37:41
+
+---
+
+### 📢 [Vercel Board now supports MCP Events](https://vercel.com/changelog/vercel-board-now-supports-mcp-events)
+来源: Vercel AI SDK | 时间: 2026/12/10 06:12:00
+
+---
+
+### 📢 [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents)
+来源: LangChain Blog | 时间: 2026/12/10 03:28:39
+
+---
+
+### 📢 [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
+来源: OpenAI | 时间: 2026/12/10 02:00:00
+
+---
+
 ### 📢 [Enable safe agentic payments through your agent with AgentCore payments](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/)
 来源: AWS ML Blog | 时间: 2026/12/10 01:59:42
 
@@ -32,8 +52,48 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [The Citizen Evaluator: the missing half of the Citizen Developer](https://www.langchain.com/blog/citizen-evaluator-developer)
+来源: LangChain Blog | 时间: 2026/12/9 19:33:07
+
+---
+
+### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/9 19:33:07
+
+---
+
+### 📢 [" name="description"/><meta content=](https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith)
+来源: LangChain Blog | 时间: 2026/12/9 19:33:07
+
+---
+
+### 📢 [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
+来源: OpenAI | 时间: 2026/12/9 17:00:00
+
+---
+
+### 📢 [The State of Production AI in 2026](https://vercel.com/blog/the-state-of-production-ai-in-2026)
+来源: Vercel AI SDK | 时间: 2026/12/9 13:00:00
+
+---
+
 ### 📢 [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
 来源: Hugging Face Blog | 时间: 2026/12/9 08:00:00
+
+---
+
+### 📢 [How vLLM and NVIDIA NIM Accelerate Open Model Inference](https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference)
+来源: vLLM Blog | 时间: 2026/12/9 08:00:00
+
+---
+
+### 📢 [Use your AI Gateway credits in Factory](https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory)
+来源: Vercel AI SDK | 时间: 2026/12/9 08:00:00
+
+---
+
+### 📢 [Create custom monitors for Speed Insights and Web Analytics](https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics)
+来源: Vercel AI SDK | 时间: 2026/12/9 08:00:00
 
 ---
 
@@ -49,66 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
 来源: Hugging Face Blog | 时间: 2026/12/9 04:06:21
-
----
-
-### 📢 [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
-来源: OpenAI | 时间: 2026/12/9 02:00:00
-
----
-
-### 📢 [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
-来源: OpenAI | 时间: 2026/12/8 16:00:00
-
----
-
-### 📢 [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
-来源: OpenAI | 时间: 2026/12/8 13:00:00
-
----
-
-### 📢 [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
-来源: Hugging Face Blog | 时间: 2026/12/8 08:00:00
-
----
-
-### 📢 [MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving](https://vllm.ai/blog/2026-12-07-mixfusion)
-来源: vLLM Blog | 时间: 2026/12/7 08:00:00
-
----
-
-### 📢 [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)
-来源: vLLM Blog | 时间: 2026/12/7 08:00:00
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/5 08:00:00
-
----
-
-### 📢 [Qwen4-35B-A3B on vLLM: Day-0 Support](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
-来源: vLLM Blog | 时间: 2026/12/4 08:00:00
-
----
-
-### 📢 [vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)
-来源: vLLM Blog | 时间: 2026/12/2 08:00:00
-
----
-
-### 📢 [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
-来源: Google DeepMind | 时间: 2026/12/2 00:58:29
-
----
-
-### 📢 [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)
-来源: Google DeepMind | 时间: 2026/11/24 21:07:53
-
----
-
-### 📢 [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
-来源: Google DeepMind | 时间: 2026/11/24 00:59:40
 
 ---
 <!-- END_LIVE_FEEDS -->
