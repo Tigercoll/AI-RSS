@@ -5,13 +5,63 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/11 13:32:45
+🕒 最后自动更新时间：2026/12/12 07:01:55
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/12 06:36:00
+
+---
+
+### 📢 [Save the Dates for PyTorch Conferences in 2027](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/)
+来源: PyTorch Blog | 时间: 2026/12/12 03:27:20
+
+---
+
+### 📢 [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
+来源: OpenAI | 时间: 2026/12/12 03:00:00
+
+---
+
+### 📢 [Introducing Claude Managed Agents for Amazon Bedrock (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)
+来源: AWS ML Blog | 时间: 2026/12/12 00:12:47
+
+---
+
+### 📢 [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)
+来源: Google DeepMind | 时间: 2026/12/11 22:59:34
+
+---
+
+### 📢 [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
+来源: OpenAI | 时间: 2026/12/11 08:00:00
+
+---
+
+### 📢 [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)
+来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
+
+---
+
+### 📢 [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)
+来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
+
+---
+
+### 📢 [GPT-6.3 Astra now available on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
+
+---
+
+### 📢 [Vercel Passport Python SDK is now available](https://vercel.com/changelog/vercel-passport-python)
+来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
+
+---
+
 ### 📢 [How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/11 06:29:27
 
@@ -19,6 +69,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Build conversational voice agents on WebRTC with Amazon IVS](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)
 来源: AWS ML Blog | 时间: 2026/12/11 05:29:28
+
+---
+
+### 📢 [Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/11 04:27:46
 
 ---
 
@@ -32,83 +87,28 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Track agent failures with continuous insights in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/)
-来源: AWS ML Blog | 时间: 2026/12/11 03:11:01
+### 📢 [Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/)
+来源: Google DeepMind | 时间: 2026/12/11 01:06:40
+
+---
+
+### 📢 [How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/11 01:01:50
+
+---
+
+### 📢 [Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/)
+来源: PyTorch Blog | 时间: 2026/12/11 00:52:32
+
+---
+
+### 📢 [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
+来源: Hugging Face Blog | 时间: 2026/12/10 23:05:52
 
 ---
 
 ### 📢 [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)
 来源: OpenAI | 时间: 2026/12/10 23:00:00
-
----
-
-### 📢 [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
-来源: OpenAI | 时间: 2026/12/10 22:00:00
-
----
-
-### 📢 [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
-来源: Google DeepMind | 时间: 2026/12/10 21:59:25
-
----
-
-### 📢 [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information)
-来源: OpenAI | 时间: 2026/12/10 20:00:00
-
----
-
-### 📢 [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
-来源: Hugging Face Blog | 时间: 2026/12/10 17:18:08
-
----
-
-### 📢 [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
-来源: OpenAI | 时间: 2026/12/10 16:00:00
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/10 08:00:00
-
----
-
-### 📢 [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages)
-来源: Hugging Face Blog | 时间: 2026/12/10 08:00:00
-
----
-
-### 📢 [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)
-来源: Hugging Face Blog | 时间: 2026/12/10 08:00:00
-
----
-
-### 📢 [Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300](https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin)
-来源: vLLM Blog | 时间: 2026/12/10 08:00:00
-
----
-
-### 📢 [ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass](https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion)
-来源: vLLM Blog | 时间: 2026/12/10 08:00:00
-
----
-
-### 📢 [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents)
-来源: LangChain Blog | 时间: 2026/12/10 03:28:39
-
----
-
-### 📢 [The Citizen Evaluator: the missing half of the Citizen Developer](https://www.langchain.com/blog/citizen-evaluator-developer)
-来源: LangChain Blog | 时间: 2026/12/9 19:33:07
-
----
-
-### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/9 19:33:07
-
----
-
-### 📢 [" name="description"/><meta content=](https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith)
-来源: LangChain Blog | 时间: 2026/12/9 19:33:07
 
 ---
 <!-- END_LIVE_FEEDS -->
