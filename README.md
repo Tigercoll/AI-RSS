@@ -5,20 +5,20 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/12 07:01:55
+🕒 最后自动更新时间：2026/12/12 22:08:53
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/12 06:36:00
+### 📢 [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](https://www.langchain.com/blog/december-2026-langchain-newsletter)
+来源: LangChain Blog | 时间: 2026/12/12 08:51:39
 
 ---
 
-### 📢 [Save the Dates for PyTorch Conferences in 2027](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/)
-来源: PyTorch Blog | 时间: 2026/12/12 03:27:20
+### 📢 [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](https://www.langchain.com/blog/november-2026-langchain-newsletter)
+来源: LangChain Blog | 时间: 2026/12/12 08:42:46
 
 ---
 
@@ -42,23 +42,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)
-来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
-
----
-
 ### 📢 [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)
 来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
-
----
-
-### 📢 [GPT-6.3 Astra now available on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
-
----
-
-### 📢 [Vercel Passport Python SDK is now available](https://vercel.com/changelog/vercel-passport-python)
-来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
 
 ---
 
@@ -72,11 +57,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/11 04:27:46
-
----
-
 ### 📢 [How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)
 来源: AWS ML Blog | 时间: 2026/12/11 04:12:17
 
@@ -87,21 +67,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/)
-来源: Google DeepMind | 时间: 2026/12/11 01:06:40
-
----
-
-### 📢 [How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/11 01:01:50
-
----
-
-### 📢 [Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/)
-来源: PyTorch Blog | 时间: 2026/12/11 00:52:32
-
----
-
 ### 📢 [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
 来源: Hugging Face Blog | 时间: 2026/12/10 23:05:52
 
@@ -109,6 +74,41 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)
 来源: OpenAI | 时间: 2026/12/10 23:00:00
+
+---
+
+### 📢 [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
+来源: OpenAI | 时间: 2026/12/10 22:00:00
+
+---
+
+### 📢 [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+来源: Google DeepMind | 时间: 2026/12/10 21:59:25
+
+---
+
+### 📢 [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
+来源: Hugging Face Blog | 时间: 2026/12/10 17:18:08
+
+---
+
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/10 08:00:00
+
+---
+
+### 📢 [Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300](https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin)
+来源: vLLM Blog | 时间: 2026/12/10 08:00:00
+
+---
+
+### 📢 [ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass](https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion)
+来源: vLLM Blog | 时间: 2026/12/10 08:00:00
+
+---
+
+### 📢 [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents)
+来源: LangChain Blog | 时间: 2026/12/10 03:28:39
 
 ---
 <!-- END_LIVE_FEEDS -->
