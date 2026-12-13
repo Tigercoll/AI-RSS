@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/13 13:51:54
+🕒 最后自动更新时间：2026/12/14 05:06:02
 
 ---
 
@@ -37,11 +37,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Save the Dates for PyTorch Conferences in 2027](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/)
-来源: PyTorch Blog | 时间: 2026/12/12 03:27:20
-
----
-
 ### 📢 [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 来源: OpenAI | 时间: 2026/12/12 03:00:00
 
@@ -64,21 +59,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)
 来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
-
----
-
-### 📢 [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)
-来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
-
----
-
-### 📢 [GPT-6.3 Astra now available on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
-
----
-
-### 📢 [Vercel Passport Python SDK is now available](https://vercel.com/changelog/vercel-passport-python)
-来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
 
 ---
 
@@ -109,6 +89,26 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/)
 来源: NVIDIA Developer Blog | 时间: 2026/12/11 01:01:50
+
+---
+
+### 📢 [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
+来源: Hugging Face Blog | 时间: 2026/12/10 23:05:52
+
+---
+
+### 📢 [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)
+来源: OpenAI | 时间: 2026/12/10 23:00:00
+
+---
+
+### 📢 [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
+来源: OpenAI | 时间: 2026/12/10 22:00:00
+
+---
+
+### 📢 [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+来源: Google DeepMind | 时间: 2026/12/10 21:59:25
 
 ---
 <!-- END_LIVE_FEEDS -->
