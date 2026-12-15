@@ -5,15 +5,75 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/14 21:10:58
+🕒 最后自动更新时间：2026/12/15 19:53:51
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [" name="description"/><meta content=](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)
+来源: LangChain Blog | 时间: 2026/12/15 10:46:40
+
+---
+
+### 📢 [Polly is generally available everywhere you work in LangSmith](https://www.langchain.com/blog/polly-langsmith-ga)
+来源: LangChain Blog | 时间: 2026/12/15 07:07:01
+
+---
+
+### 📢 [Introducing Polly: Your AI Agent Engineer](https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer)
+来源: LangChain Blog | 时间: 2026/12/15 07:07:01
+
+---
+
+### 📢 [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](https://www.langchain.com/blog/november-2026-langchain-newsletter)
+来源: LangChain Blog | 时间: 2026/12/15 06:34:15
+
+---
+
+### 📢 [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
+来源: Hugging Face Blog | 时间: 2026/12/15 05:49:44
+
+---
+
+### 📢 [From pilot to production: What it takes to deploy AWS Quick at enterprise scale](https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/)
+来源: AWS ML Blog | 时间: 2026/12/15 04:02:11
+
+---
+
+### 📢 [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
+来源: OpenAI | 时间: 2026/12/15 04:00:00
+
+---
+
+### 📢 [re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands](https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)
+来源: AWS ML Blog | 时间: 2026/12/15 02:44:07
+
+---
+
+### 📢 [Meet Skydive](https://openai.com/index/meet-skydive)
+来源: OpenAI | 时间: 2026/12/15 02:00:00
+
+---
+
+### 📢 [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)
+来源: OpenAI | 时间: 2026/12/15 02:00:00
+
+---
+
+### 📢 [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)
+来源: OpenAI | 时间: 2026/12/14 20:00:00
+
+---
+
 ### 📢 [Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash)
 来源: vLLM Blog | 时间: 2026/12/14 08:00:00
+
+---
+
+### 📢 [BackOfficeBench: Can AI Agents Run a Back Office?](https://www.llamaindex.ai/blog/introducing-backofficebench)
+来源: LlamaIndex Blog | 时间: 2026/12/14 08:00:00
 
 ---
 
@@ -22,38 +82,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [" name="description"/><meta content=](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)
-来源: LangChain Blog | 时间: 2026/12/13 06:31:59
-
----
-
-### 📢 [What It Actually Takes to Build on the Second Frontier of Intelligence](https://www.langchain.com/blog/second-frontier-of-intelligence)
-来源: LangChain Blog | 时间: 2026/12/13 02:37:13
-
----
-
-### 📢 [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](https://www.langchain.com/blog/december-2026-langchain-newsletter)
-来源: LangChain Blog | 时间: 2026/12/12 08:51:39
-
----
-
-### 📢 [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](https://www.langchain.com/blog/november-2026-langchain-newsletter)
-来源: LangChain Blog | 时间: 2026/12/12 08:42:46
-
----
-
 ### 📢 [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/)
 来源: NVIDIA Developer Blog | 时间: 2026/12/12 06:36:00
 
 ---
 
-### 📢 [Save the Dates for PyTorch Conferences in 2027](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/)
-来源: PyTorch Blog | 时间: 2026/12/12 03:27:20
-
----
-
-### 📢 [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
-来源: OpenAI | 时间: 2026/12/12 03:00:00
+### 📢 [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/12 05:18:10
 
 ---
 
@@ -67,48 +102,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
-来源: OpenAI | 时间: 2026/12/11 08:00:00
-
----
-
-### 📢 [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)
-来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
-
----
-
 ### 📢 [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)
 来源: Hugging Face Blog | 时间: 2026/12/11 08:00:00
 
 ---
 
-### 📢 [GPT-6.3 Astra now available on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
-
----
-
-### 📢 [Vercel Passport Python SDK is now available](https://vercel.com/changelog/vercel-passport-python)
-来源: Vercel AI SDK | 时间: 2026/12/11 08:00:00
-
----
-
 ### 📢 [How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/11 06:29:27
-
----
-
-### 📢 [Build conversational voice agents on WebRTC with Amazon IVS](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)
-来源: AWS ML Blog | 时间: 2026/12/11 05:29:28
-
----
-
-### 📢 [Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/11 04:27:46
-
----
-
-### 📢 [How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)
-来源: AWS ML Blog | 时间: 2026/12/11 04:12:17
 
 ---
 <!-- END_LIVE_FEEDS -->
