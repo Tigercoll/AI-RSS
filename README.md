@@ -5,20 +5,20 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/17 00:52:24
+🕒 最后自动更新时间：2026/12/17 07:51:44
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
-来源: LangChain Blog | 时间: 2026/12/17 00:50:41
+### 📢 [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
+来源: AWS ML Blog | 时间: 2026/12/17 04:36:31
 
 ---
 
-### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
-来源: LangChain Blog | 时间: 2026/12/17 00:48:56
+### 📢 [How Sevii builds autonomous cyber defense agents with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/)
+来源: AWS ML Blog | 时间: 2026/12/17 03:53:32
 
 ---
 
@@ -37,16 +37,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Protein binder design with Deep Agents and open-weight models](https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models)
-来源: LangChain Blog | 时间: 2026/12/16 18:03:27
-
----
-
-### 📢 [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents)
-来源: LangChain Blog | 时间: 2026/12/16 18:03:27
-
----
-
 ### 📢 [Build Your Next AI Project Using Open Models on NVIDIA Jetson](https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/)
 来源: NVIDIA Developer Blog | 时间: 2026/12/16 10:12:10
 
@@ -57,13 +47,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/16 08:00:00
+### 📢 [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)
+来源: OpenAI | 时间: 2026/12/16 08:00:00
 
 ---
 
-### 📢 [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release)
-来源: Hugging Face Blog | 时间: 2026/12/16 08:00:00
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/16 08:00:00
 
 ---
 
@@ -77,8 +67,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/16 06:56:08
+### 📢 [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/16 05:44:47
 
 ---
 
@@ -87,18 +77,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring](https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/)
-来源: AWS ML Blog | 时间: 2026/12/16 03:38:01
-
----
-
-### 📢 [Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/)
-来源: AWS ML Blog | 时间: 2026/12/16 03:22:56
-
----
-
-### 📢 [DeepSeek V4.1 Flash 1214 is now available in Token Pass](https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass)
-来源: Vercel AI SDK | 时间: 2026/12/16 03:09:00
+### 📢 [Streaming Market Data at Scale with NVIDIA Holoscan Finance](https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/16 04:27:03
 
 ---
 
@@ -109,6 +89,26 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
 来源: Hugging Face Blog | 时间: 2026/12/16 02:00:53
+
+---
+
+### 📢 [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)
+来源: OpenAI | 时间: 2026/12/16 02:00:00
+
+---
+
+### 📢 [The judgement bubble](https://openai.com/index/the-judgement-bubble)
+来源: OpenAI | 时间: 2026/12/16 02:00:00
+
+---
+
+### 📢 [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+来源: Google DeepMind | 时间: 2026/12/16 01:53:30
+
+---
+
+### 📢 [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+来源: Hugging Face Blog | 时间: 2026/12/15 23:47:52
 
 ---
 <!-- END_LIVE_FEEDS -->
