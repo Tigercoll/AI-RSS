@@ -5,70 +5,110 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/17 20:39:07
+🕒 最后自动更新时间：2026/12/18 03:36:02
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
+来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
+
+---
+
+### 📢 [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/)
+来源: AWS ML Blog | 时间: 2026/12/18 02:31:34
+
+---
+
+### 📢 [How operations teams use AWS Quick to achieve operational excellence](https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/)
+来源: AWS ML Blog | 时间: 2026/12/18 02:12:48
+
+---
+
+### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
+
+---
+
+### 📢 [PyTorch 2.16 Release Blog](https://pytorch.org/blog/pytorch-2-16-release-blog/)
+来源: PyTorch Blog | 时间: 2026/12/18 01:45:48
+
+---
+
+### 📢 [Flexible Floating Point Precision and Analysis in CCCL](https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/18 01:39:35
+
+---
+
+### 📢 [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/18 01:15:10
+
+---
+
+### 📢 [Global post-election report](https://openai.com/index/global-post-election-report)
+来源: OpenAI | 时间: 2026/12/18 01:00:00
+
+---
+
+### 📢 [Audited ZDR is now live on AI Gateway](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/18 01:00:00
+
+---
+
+### 📢 [Where to split large models across GPU nodes, Part 1: Training](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/)
+来源: AWS ML Blog | 时间: 2026/12/18 00:07:20
+
+---
+
+### 📢 [Where to split large models across GPU nodes, Part 2: Inference](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/)
+来源: AWS ML Blog | 时间: 2026/12/18 00:07:06
+
+---
+
+### 📢 [Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/18 00:06:12
+
+---
+
+### 📢 [PyTorch Foundation Ambassador Community Highlights December 2026](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/)
+来源: PyTorch Blog | 时间: 2026/12/17 20:27:20
+
+---
+
 ### 📢 [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
 来源: OpenAI | 时间: 2026/12/17 08:00:00
 
 ---
 
-### 📢 [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
-来源: Google DeepMind | 时间: 2026/12/17 00:00:35
-
----
-
-### 📢 [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)
-来源: OpenAI | 时间: 2026/12/16 08:00:00
-
----
-
-### 📢 [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)
-来源: OpenAI | 时间: 2026/12/16 08:00:00
-
----
-
 ### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/16 08:00:00
+来源: Anthropic News | 时间: 2026/12/17 08:00:00
 
 ---
 
-### 📢 [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
-来源: Google DeepMind | 时间: 2026/12/16 02:01:30
+### 📢 [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
 
 ---
 
-### 📢 [The judgement bubble](https://openai.com/index/the-judgement-bubble)
-来源: OpenAI | 时间: 2026/12/16 02:00:00
+### 📢 [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
+来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
 
 ---
 
-### 📢 [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
-来源: Google DeepMind | 时间: 2026/12/16 01:53:30
+### 📢 [OCRia-1.7: LlamaParse Agentic Crosses 90 on ParseBench-2](https://www.llamaindex.ai/blog/introducing-ocria-1-7)
+来源: LlamaIndex Blog | 时间: 2026/12/17 08:00:00
 
 ---
 
-### 📢 [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
-来源: Google DeepMind | 时间: 2026/12/15 17:55:26
+### 📢 [Ground Agents in Business Context with NVIDIA Auto-Ontology](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/17 06:54:13
 
 ---
 
-### 📢 [Features](https://www.anthropic.com/news/features)
-来源: Anthropic News | 时间: 2026/9/21 08:00:00
-
----
-
-### 📢 [Joint Statement Cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-来源: Anthropic News | 时间: 未知时间
-
----
-
-### 📢 [Risk Report Updates](https://www.anthropic.com/news/risk-report-updates)
-来源: Anthropic News | 时间: 未知时间
+### 📢 [Agent Plugins 1.1 brings portable hooks to agents](https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents)
+来源: Vercel AI SDK | 时间: 2026/12/17 05:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
