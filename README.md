@@ -5,40 +5,20 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/17 13:10:07
+🕒 最后自动更新时间：2026/12/17 20:39:07
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
-来源: AWS ML Blog | 时间: 2026/12/17 04:36:31
-
----
-
-### 📢 [How Sevii builds autonomous cyber defense agents with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/)
-来源: AWS ML Blog | 时间: 2026/12/17 03:53:32
-
----
-
-### 📢 [Trust in Depth at work: Let agents do more, on your terms](https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/)
-来源: AWS ML Blog | 时间: 2026/12/17 00:43:51
+### 📢 [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
+来源: OpenAI | 时间: 2026/12/17 08:00:00
 
 ---
 
 ### 📢 [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
 来源: Google DeepMind | 时间: 2026/12/17 00:00:35
-
----
-
-### 📢 [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)
-来源: Hugging Face Blog | 时间: 2026/12/16 20:20:44
-
----
-
-### 📢 [Build Your Next AI Project Using Open Models on NVIDIA Jetson](https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/16 10:12:10
 
 ---
 
@@ -57,43 +37,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
-来源: vLLM Blog | 时间: 2026/12/16 08:00:00
-
----
-
-### 📢 [vLLM-GR in Production: Serving OneTrans at TikTok](https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving)
-来源: vLLM Blog | 时间: 2026/12/16 08:00:00
-
----
-
-### 📢 [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/16 05:44:47
-
----
-
-### 📢 [How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/)
-来源: AWS ML Blog | 时间: 2026/12/16 04:43:18
-
----
-
-### 📢 [Streaming Market Data at Scale with NVIDIA Holoscan Finance](https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/16 04:27:03
-
----
-
 ### 📢 [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
 来源: Google DeepMind | 时间: 2026/12/16 02:01:30
-
----
-
-### 📢 [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
-来源: Hugging Face Blog | 时间: 2026/12/16 02:00:53
-
----
-
-### 📢 [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)
-来源: OpenAI | 时间: 2026/12/16 02:00:00
 
 ---
 
@@ -107,8 +52,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
-来源: Hugging Face Blog | 时间: 2026/12/15 23:47:52
+### 📢 [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+来源: Google DeepMind | 时间: 2026/12/15 17:55:26
+
+---
+
+### 📢 [Features](https://www.anthropic.com/news/features)
+来源: Anthropic News | 时间: 2026/9/21 08:00:00
+
+---
+
+### 📢 [Joint Statement Cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+来源: Anthropic News | 时间: 未知时间
+
+---
+
+### 📢 [Risk Report Updates](https://www.anthropic.com/news/risk-report-updates)
+来源: Anthropic News | 时间: 未知时间
 
 ---
 <!-- END_LIVE_FEEDS -->
