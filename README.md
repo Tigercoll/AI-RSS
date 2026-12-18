@@ -5,13 +5,33 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/18 03:36:02
+🕒 最后自动更新时间：2026/12/18 08:18:33
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)
+来源: Hugging Face Blog | 时间: 2026/12/18 06:51:03
+
+---
+
+### 📢 [Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/18 05:44:29
+
+---
+
+### 📢 [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
+来源: AWS ML Blog | 时间: 2026/12/18 05:02:54
+
+---
+
+### 📢 [Workflow SDK now supports unlimited events per run](https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run)
+来源: Vercel AI SDK | 时间: 2026/12/18 04:12:00
+
+---
+
 ### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
 来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
 
@@ -62,16 +82,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Where to split large models across GPU nodes, Part 2: Inference](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/)
-来源: AWS ML Blog | 时间: 2026/12/18 00:07:06
-
----
-
-### 📢 [Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/18 00:06:12
-
----
-
 ### 📢 [PyTorch Foundation Ambassador Community Highlights December 2026](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/)
 来源: PyTorch Blog | 时间: 2026/12/17 20:27:20
 
@@ -92,11 +102,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
-来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
-
----
-
 ### 📢 [OCRia-1.7: LlamaParse Agentic Crosses 90 on ParseBench-2](https://www.llamaindex.ai/blog/introducing-ocria-1-7)
 来源: LlamaIndex Blog | 时间: 2026/12/17 08:00:00
 
@@ -104,11 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Ground Agents in Business Context with NVIDIA Auto-Ontology](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/)
 来源: NVIDIA Developer Blog | 时间: 2026/12/17 06:54:13
-
----
-
-### 📢 [Agent Plugins 1.1 brings portable hooks to agents](https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents)
-来源: Vercel AI SDK | 时间: 2026/12/17 05:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
