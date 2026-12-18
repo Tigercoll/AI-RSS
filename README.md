@@ -5,30 +5,30 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/19 01:30:45
+🕒 最后自动更新时间：2026/12/19 05:42:59
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async)
-来源: LangChain Blog | 时间: 2026/12/19 00:20:23
+### 📢 [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
+来源: AWS ML Blog | 时间: 2026/12/19 03:10:24
 
 ---
 
-### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/19 00:19:37
+### 📢 [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)
+来源: AWS ML Blog | 时间: 2026/12/19 02:44:55
 
 ---
 
-### 📢 [LangSmith Tool Gateway: Secure, governed tool use for agents](https://www.langchain.com/blog/langsmith-tool-gateway)
-来源: LangChain Blog | 时间: 2026/12/19 00:19:21
+### 📢 [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
+来源: AWS ML Blog | 时间: 2026/12/19 02:17:12
 
 ---
 
-### 📢 [New context engineering challenges in late 2026](https://www.langchain.com/blog/context-engineering-challenges-late-2026)
-来源: LangChain Blog | 时间: 2026/12/19 00:18:54
+### 📢 [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
+来源: OpenAI | 时间: 2026/12/18 19:30:00
 
 ---
 
@@ -39,11 +39,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
 来源: OpenAI | 时间: 2026/12/18 16:00:00
-
----
-
-### 📢 [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
-来源: Hugging Face Blog | 时间: 2026/12/18 13:00:13
 
 ---
 
@@ -62,23 +57,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Gemini Helium now available on AI Gateway](https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Raven-1 now available on AI Gateway for free](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free)
-来源: Vercel AI SDK | 时间: 2026/12/18 08:00:00
-
----
-
 ### 📢 [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
 来源: AWS ML Blog | 时间: 2026/12/18 05:02:54
-
----
-
-### 📢 [Workflow SDK now supports unlimited events per run](https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run)
-来源: Vercel AI SDK | 时间: 2026/12/18 04:12:00
 
 ---
 
@@ -87,28 +67,48 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/18 02:54:41
-
----
-
-### 📢 [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/)
-来源: AWS ML Blog | 时间: 2026/12/18 02:31:34
-
----
-
-### 📢 [How operations teams use AWS Quick to achieve operational excellence](https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/)
-来源: AWS ML Blog | 时间: 2026/12/18 02:12:48
-
----
-
 ### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
 来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
 
 ---
 
-### 📢 [PyTorch 2.16 Release Blog](https://pytorch.org/blog/pytorch-2-16-release-blog/)
-来源: PyTorch Blog | 时间: 2026/12/18 01:45:48
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/17 08:00:00
+
+---
+
+### 📢 [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
+
+---
+
+### 📢 [Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
+来源: vLLM Blog | 时间: 2026/12/16 08:00:00
+
+---
+
+### 📢 [vLLM-GR in Production: Serving OneTrans at TikTok](https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving)
+来源: vLLM Blog | 时间: 2026/12/16 08:00:00
+
+---
+
+### 📢 [When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM](https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce)
+来源: vLLM Blog | 时间: 2026/12/15 08:00:00
+
+---
+
+### 📢 [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+来源: Anthropic News | 时间: 2026/12/10 08:00:00
+
+---
+
+### 📢 [Features](https://www.anthropic.com/news/features)
+来源: Anthropic News | 时间: 2026/9/21 08:00:00
+
+---
+
+### 📢 [Joint Statement Cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+来源: Anthropic News | 时间: 未知时间
 
 ---
 <!-- END_LIVE_FEEDS -->
