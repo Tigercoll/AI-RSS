@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/20 05:00:21
+🕒 最后自动更新时间：2026/12/20 07:49:56
 
 ---
 
@@ -14,6 +14,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- START_LIVE_FEEDS -->
 ### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
 来源: LangChain Blog | 时间: 2026/12/20 01:04:47
+
+---
+
+### 📢 [Muse Glimmer 1.5 now available on AI Gateway](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/19 08:00:00
 
 ---
 
@@ -102,13 +107,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Seedance 2.6 now available on AI Gateway](https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway)
+### 📢 [Kling 4.5 Preview now available on AI Gateway](https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway)
 来源: Vercel AI SDK | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
-来源: AWS ML Blog | 时间: 2026/12/18 05:02:54
 
 ---
 <!-- END_LIVE_FEEDS -->
