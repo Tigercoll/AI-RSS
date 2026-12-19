@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/19 05:42:59
+🕒 最后自动更新时间：2026/12/19 12:30:17
 
 ---
 
@@ -42,17 +42,22 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Market beyond your means](https://openai.com/index/market-beyond-your-means)
+### 📢 [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+来源: Hugging Face Blog | 时间: 2026/12/18 13:00:13
+
+---
+
+### 📢 [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)
 来源: OpenAI | 时间: 2026/12/18 08:00:00
 
 ---
 
-### 📢 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
-来源: Hugging Face Blog | 时间: 2026/12/18 08:00:00
+### 📢 [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)
+来源: vLLM Blog | 时间: 2026/12/18 08:00:00
 
 ---
 
-### 📢 [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)
+### 📢 [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41)
 来源: vLLM Blog | 时间: 2026/12/18 08:00:00
 
 ---
@@ -82,6 +87,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
+来源: Google DeepMind | 时间: 2026/12/17 00:00:35
+
+---
+
 ### 📢 [Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
 来源: vLLM Blog | 时间: 2026/12/16 08:00:00
 
@@ -92,23 +102,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM](https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce)
-来源: vLLM Blog | 时间: 2026/12/15 08:00:00
+### 📢 [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+来源: Google DeepMind | 时间: 2026/12/16 01:53:30
 
 ---
 
-### 📢 [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
-来源: Anthropic News | 时间: 2026/12/10 08:00:00
-
----
-
-### 📢 [Features](https://www.anthropic.com/news/features)
-来源: Anthropic News | 时间: 2026/9/21 08:00:00
-
----
-
-### 📢 [Joint Statement Cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-来源: Anthropic News | 时间: 未知时间
+### 📢 [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+来源: Google DeepMind | 时间: 2026/12/15 17:55:26
 
 ---
 <!-- END_LIVE_FEEDS -->
