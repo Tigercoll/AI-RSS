@@ -5,15 +5,40 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/19 19:40:53
+🕒 最后自动更新时间：2026/12/20 00:44:02
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/20 00:38:11
+
+---
+
+### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
+来源: LangChain Blog | 时间: 2026/12/19 06:06:59
+
+---
+
+### 📢 [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/)
+来源: PyTorch Blog | 时间: 2026/12/19 05:55:35
+
+---
+
+### 📢 [Token Pass now starts at $5 for up to $100 in tokens](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens)
+来源: Vercel AI SDK | 时间: 2026/12/19 05:30:00
+
+---
+
 ### 📢 [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
 来源: AWS ML Blog | 时间: 2026/12/19 03:10:24
+
+---
+
+### 📢 [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/)
+来源: PyTorch Blog | 时间: 2026/12/19 02:57:04
 
 ---
 
@@ -24,6 +49,16 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/19 02:17:12
+
+---
+
+### 📢 [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async)
+来源: LangChain Blog | 时间: 2026/12/19 00:20:23
+
+---
+
+### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/19 00:19:37
 
 ---
 
@@ -57,58 +92,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](https://vllm.ai/blog/2026-12-18-toward-zero-mismatch-rl-any-mix-nvidia-gpus)
-来源: vLLM Blog | 时间: 2026/12/18 08:00:00
-
----
-
 ### 📢 [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)
 来源: vLLM Blog | 时间: 2026/12/18 08:00:00
 
 ---
 
+### 📢 [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41)
+来源: vLLM Blog | 时间: 2026/12/18 08:00:00
+
+---
+
+### 📢 [Seedance 2.6 now available on AI Gateway](https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/18 08:00:00
+
+---
+
 ### 📢 [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
 来源: AWS ML Blog | 时间: 2026/12/18 05:02:54
-
----
-
-### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
-来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
-
----
-
-### 📢 [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/18 02:54:41
-
----
-
-### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
-来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
-
----
-
-### 📢 [Flexible Floating Point Precision and Analysis in CCCL](https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/18 01:39:35
-
----
-
-### 📢 [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/18 01:15:10
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/17 08:00:00
-
----
-
-### 📢 [OCRia-1.7: LlamaParse Agentic Crosses 90 on ParseBench-2](https://www.llamaindex.ai/blog/introducing-ocria-1-7)
-来源: LlamaIndex Blog | 时间: 2026/12/17 08:00:00
-
----
-
-### 📢 [Ground Agents in Business Context with NVIDIA Auto-Ontology](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/17 06:54:13
 
 ---
 <!-- END_LIVE_FEEDS -->
