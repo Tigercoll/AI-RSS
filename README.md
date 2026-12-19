@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/20 00:44:02
+🕒 最后自动更新时间：2026/12/20 05:00:21
 
 ---
 
@@ -13,7 +13,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 <!-- START_LIVE_FEEDS -->
 ### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/20 00:38:11
+来源: LangChain Blog | 时间: 2026/12/20 01:04:47
 
 ---
 
