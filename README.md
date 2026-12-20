@@ -5,23 +5,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/20 19:49:33
+🕒 最后自动更新时间：2026/12/21 01:01:30
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/20 01:04:47
-
----
-
-### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
-来源: LangChain Blog | 时间: 2026/12/19 06:06:59
-
----
-
 ### 📢 [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
 来源: AWS ML Blog | 时间: 2026/12/19 03:10:24
 
@@ -34,16 +24,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/19 02:17:12
-
----
-
-### 📢 [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async)
-来源: LangChain Blog | 时间: 2026/12/19 00:20:23
-
----
-
-### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/19 00:19:37
 
 ---
 
@@ -102,13 +82,33 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+### 📢 [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
 来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
 
 ---
 
 ### 📢 [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
 来源: Google DeepMind | 时间: 2026/12/17 00:00:35
+
+---
+
+### 📢 [Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
+来源: vLLM Blog | 时间: 2026/12/16 08:00:00
+
+---
+
+### 📢 [vLLM-GR in Production: Serving OneTrans at TikTok](https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving)
+来源: vLLM Blog | 时间: 2026/12/16 08:00:00
+
+---
+
+### 📢 [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+来源: Google DeepMind | 时间: 2026/12/16 01:53:30
+
+---
+
+### 📢 [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+来源: Google DeepMind | 时间: 2026/12/15 17:55:26
 
 ---
 <!-- END_LIVE_FEEDS -->
