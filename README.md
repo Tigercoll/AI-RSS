@@ -5,15 +5,30 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/21 12:44:25
+🕒 最后自动更新时间：2026/12/21 22:37:33
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [How VLMs Learn to Parse: SFT, RL and Reward Design](https://www.llamaindex.ai/blog/training-how-vlms-learn-to-parse)
-来源: LlamaIndex Blog | 时间: 2026/12/20 08:00:00
+### 📢 [Introducing OpenAI Voyager](https://openai.com/index/voyager)
+来源: OpenAI | 时间: 2026/12/21 22:00:00
+
+---
+
+### 📢 [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)
+来源: OpenAI | 时间: 2026/12/21 14:00:00
+
+---
+
+### 📢 [The next generation of game development](https://openai.com/index/next-generation-game-development)
+来源: OpenAI | 时间: 2026/12/21 13:44:00
+
+---
+
+### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
+来源: vLLM Blog | 时间: 2026/12/21 08:00:00
 
 ---
 
@@ -22,33 +37,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Muse Glimmer 1.5 now available on AI Gateway](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/19 08:00:00
-
----
-
 ### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
 来源: LangChain Blog | 时间: 2026/12/19 06:06:59
 
 ---
 
-### 📢 [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/)
-来源: PyTorch Blog | 时间: 2026/12/19 05:55:35
-
----
-
-### 📢 [Token Pass now starts at $5 for up to $100 in tokens](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens)
-来源: Vercel AI SDK | 时间: 2026/12/19 05:30:00
-
----
-
 ### 📢 [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
 来源: AWS ML Blog | 时间: 2026/12/19 03:10:24
-
----
-
-### 📢 [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/)
-来源: PyTorch Blog | 时间: 2026/12/19 02:57:04
 
 ---
 
@@ -77,28 +72,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
-来源: OpenAI | 时间: 2026/12/18 16:00:00
-
----
-
-### 📢 [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
-来源: OpenAI | 时间: 2026/12/18 16:00:00
-
----
-
 ### 📢 [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
 来源: Hugging Face Blog | 时间: 2026/12/18 13:00:13
-
----
-
-### 📢 [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)
-来源: OpenAI | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
-来源: Hugging Face Blog | 时间: 2026/12/18 08:00:00
 
 ---
 
@@ -109,6 +84,31 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41)
 来源: vLLM Blog | 时间: 2026/12/18 08:00:00
+
+---
+
+### 📢 [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
+来源: AWS ML Blog | 时间: 2026/12/18 05:02:54
+
+---
+
+### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
+来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
+
+---
+
+### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
+
+---
+
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/17 08:00:00
+
+---
+
+### 📢 [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
+来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
