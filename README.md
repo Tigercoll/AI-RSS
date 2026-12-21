@@ -5,13 +5,43 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/21 22:37:33
+🕒 最后自动更新时间：2026/12/22 06:26:31
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/)
+来源: AWS ML Blog | 时间: 2026/12/22 05:20:55
+
+---
+
+### 📢 [Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/)
+来源: AWS ML Blog | 时间: 2026/12/22 03:58:28
+
+---
+
+### 📢 [Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)
+来源: AWS ML Blog | 时间: 2026/12/22 03:48:44
+
+---
+
+### 📢 [Introducing EFAv5: Nearly a decade of engineering on AWS Nitro](https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/)
+来源: AWS ML Blog | 时间: 2026/12/22 03:01:49
+
+---
+
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+
+---
+
+### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/22 01:50:40
+
+---
+
 ### 📢 [Introducing OpenAI Voyager](https://openai.com/index/voyager)
 来源: OpenAI | 时间: 2026/12/21 22:00:00
 
@@ -27,53 +57,43 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+来源: OpenAI | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Policy](https://www.anthropic.com/news/policy)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
 ### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
 来源: vLLM Blog | 时间: 2026/12/21 08:00:00
 
 ---
 
-### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/20 01:04:47
+### 📢 [Building a CLI for coding agents](https://www.langchain.com/blog/building-a-cli-for-coding-agents)
+来源: LangChain Blog | 时间: 2026/12/21 05:47:18
+
+---
+
+### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
+来源: LangChain Blog | 时间: 2026/12/21 05:47:18
 
 ---
 
 ### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
-来源: LangChain Blog | 时间: 2026/12/19 06:06:59
-
----
-
-### 📢 [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
-来源: AWS ML Blog | 时间: 2026/12/19 03:10:24
-
----
-
-### 📢 [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)
-来源: AWS ML Blog | 时间: 2026/12/19 02:44:55
-
----
-
-### 📢 [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
-来源: AWS ML Blog | 时间: 2026/12/19 02:17:12
-
----
-
-### 📢 [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async)
-来源: LangChain Blog | 时间: 2026/12/19 00:20:23
-
----
-
-### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/19 00:19:37
-
----
-
-### 📢 [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
-来源: OpenAI | 时间: 2026/12/18 19:30:00
-
----
-
-### 📢 [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
-来源: Hugging Face Blog | 时间: 2026/12/18 13:00:13
+来源: LangChain Blog | 时间: 2026/12/21 05:47:18
 
 ---
 
@@ -87,28 +107,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
-来源: AWS ML Blog | 时间: 2026/12/18 05:02:54
-
----
-
 ### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
 来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
-
----
-
-### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
-来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/17 08:00:00
-
----
-
-### 📢 [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
-来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
