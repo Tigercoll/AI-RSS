@@ -5,15 +5,30 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/21 05:16:38
+🕒 最后自动更新时间：2026/12/21 12:44:25
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [How VLMs Learn to Parse: SFT, RL and Reward Design](https://www.llamaindex.ai/blog/training-how-vlms-learn-to-parse)
+来源: LlamaIndex Blog | 时间: 2026/12/20 08:00:00
+
+---
+
+### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/20 01:04:47
+
+---
+
 ### 📢 [Muse Glimmer 1.5 now available on AI Gateway](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway)
 来源: Vercel AI SDK | 时间: 2026/12/19 08:00:00
+
+---
+
+### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
+来源: LangChain Blog | 时间: 2026/12/19 06:06:59
 
 ---
 
@@ -44,6 +59,16 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/19 02:17:12
+
+---
+
+### 📢 [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async)
+来源: LangChain Blog | 时间: 2026/12/19 00:20:23
+
+---
+
+### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/19 00:19:37
 
 ---
 
@@ -84,31 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41)
 来源: vLLM Blog | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Kling 4.5 Preview now available on AI Gateway](https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Seedance 2.6 now available on AI Gateway](https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
-来源: AWS ML Blog | 时间: 2026/12/18 05:02:54
-
----
-
-### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
-来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
-
----
-
-### 📢 [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/18 02:54:41
 
 ---
 <!-- END_LIVE_FEEDS -->
