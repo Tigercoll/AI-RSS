@@ -5,30 +5,60 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/22 21:51:46
+🕒 最后自动更新时间：2026/12/23 04:44:19
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Updates to Vercel Agent Investigations in Observability Plus](https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus)
+来源: Vercel AI SDK | 时间: 2026/12/23 06:00:00
+
+---
+
+### 📢 [How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge](https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/)
+来源: AWS ML Blog | 时间: 2026/12/23 03:42:53
+
+---
+
+### 📢 [Build agentic workflows for in-house legal teams with AWS Quick and Harvey](https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/)
+来源: AWS ML Blog | 时间: 2026/12/23 03:38:45
+
+---
+
+### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
+来源: OpenAI | 时间: 2026/12/23 03:00:00
+
+---
+
+### 📢 [Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/)
+来源: AWS ML Blog | 时间: 2026/12/23 00:48:34
+
+---
+
+### 📢 [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+来源: Google DeepMind | 时间: 2026/12/22 22:02:46
+
+---
+
+### 📢 [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
+来源: OpenAI | 时间: 2026/12/22 20:00:00
+
+---
+
+### 📢 [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
+来源: OpenAI | 时间: 2026/12/22 08:00:00
+
+---
+
 ### 📢 [Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/)
 来源: AWS ML Blog | 时间: 2026/12/22 05:20:55
 
 ---
 
-### 📢 [Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/)
-来源: AWS ML Blog | 时间: 2026/12/22 03:58:28
-
----
-
-### 📢 [Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)
-来源: AWS ML Blog | 时间: 2026/12/22 03:48:44
-
----
-
-### 📢 [Introducing EFAv5: Nearly a decade of engineering on AWS Nitro](https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/)
-来源: AWS ML Blog | 时间: 2026/12/22 03:01:49
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
 
 ---
 
@@ -39,21 +69,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Introducing OpenAI Voyager](https://openai.com/index/voyager)
 来源: OpenAI | 时间: 2026/12/21 22:00:00
-
----
-
-### 📢 [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)
-来源: OpenAI | 时间: 2026/12/21 14:00:00
-
----
-
-### 📢 [The next generation of game development](https://openai.com/index/next-generation-game-development)
-来源: OpenAI | 时间: 2026/12/21 13:44:00
-
----
-
-### 📢 [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
-来源: OpenAI | 时间: 2026/12/21 08:00:00
 
 ---
 
@@ -94,21 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
 来源: LangChain Blog | 时间: 2026/12/21 05:47:18
-
----
-
-### 📢 [How VLMs Learn to Parse: SFT, RL and Reward Design](https://www.llamaindex.ai/blog/training-how-vlms-learn-to-parse)
-来源: LlamaIndex Blog | 时间: 2026/12/20 08:00:00
-
----
-
-### 📢 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
-来源: Hugging Face Blog | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)
-来源: vLLM Blog | 时间: 2026/12/18 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
