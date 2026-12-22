@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/22 06:26:31
+🕒 最后自动更新时间：2026/12/22 13:59:56
 
 ---
 
@@ -57,7 +57,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+### 📢 [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
 来源: OpenAI | 时间: 2026/12/21 08:00:00
 
 ---
@@ -74,6 +74,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
 来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter](https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5)
+来源: vLLM Blog | 时间: 2026/12/21 08:00:00
 
 ---
 
@@ -104,11 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41)
 来源: vLLM Blog | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
-来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
 
 ---
 <!-- END_LIVE_FEEDS -->
