@@ -5,35 +5,45 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/23 04:44:19
+🕒 最后自动更新时间：2026/12/23 09:08:47
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [Updates to Vercel Agent Investigations in Observability Plus](https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus)
-来源: Vercel AI SDK | 时间: 2026/12/23 06:00:00
+### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/23 08:58:55
 
 ---
 
-### 📢 [How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge](https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/)
-来源: AWS ML Blog | 时间: 2026/12/23 03:42:53
+### 📢 [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)
+来源: AWS ML Blog | 时间: 2026/12/23 07:26:22
 
 ---
 
-### 📢 [Build agentic workflows for in-house legal teams with AWS Quick and Harvey](https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/)
-来源: AWS ML Blog | 时间: 2026/12/23 03:38:45
+### 📢 [From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/)
+来源: AWS ML Blog | 时间: 2026/12/23 07:03:22
+
+---
+
+### 📢 [How to Build a Company Coding Agent with LangSmith](https://www.langchain.com/blog/how-to-build-a-company-coding-agent)
+来源: LangChain Blog | 时间: 2026/12/23 06:56:20
+
+---
+
+### 📢 [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/)
+来源: AWS ML Blog | 时间: 2026/12/23 06:45:37
+
+---
+
+### 📢 [Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/)
+来源: AWS ML Blog | 时间: 2026/12/23 05:40:14
 
 ---
 
 ### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
 来源: OpenAI | 时间: 2026/12/23 03:00:00
-
----
-
-### 📢 [Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/)
-来源: AWS ML Blog | 时间: 2026/12/23 00:48:34
 
 ---
 
@@ -52,13 +62,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/)
-来源: AWS ML Blog | 时间: 2026/12/22 05:20:55
-
----
-
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
+来源: vLLM Blog | 时间: 2026/12/22 08:00:00
 
 ---
 
@@ -102,13 +107,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
-来源: LangChain Blog | 时间: 2026/12/21 05:47:18
-
----
-
-### 📢 [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
-来源: LangChain Blog | 时间: 2026/12/21 05:47:18
+### 📢 [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)
+来源: vLLM Blog | 时间: 2026/12/18 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
