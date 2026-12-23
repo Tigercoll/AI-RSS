@@ -5,15 +5,25 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/23 17:41:47
+🕒 最后自动更新时间：2026/12/24 02:50:04
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/23 08:58:55
+### 📢 [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
+来源: AWS ML Blog | 时间: 2026/12/24 00:21:50
+
+---
+
+### 📢 [Animating worlds](https://openai.com/index/animating-worlds)
+来源: OpenAI | 时间: 2026/12/23 08:00:00
+
+---
+
+### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
+来源: vLLM Blog | 时间: 2026/12/23 08:00:00
 
 ---
 
@@ -27,18 +37,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How to Build a Company Coding Agent with LangSmith](https://www.langchain.com/blog/how-to-build-a-company-coding-agent)
-来源: LangChain Blog | 时间: 2026/12/23 06:56:20
-
----
-
 ### 📢 [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/)
 来源: AWS ML Blog | 时间: 2026/12/23 06:45:37
-
----
-
-### 📢 [Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/)
-来源: AWS ML Blog | 时间: 2026/12/23 05:40:14
 
 ---
 
@@ -72,21 +72,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/22 01:50:40
-
----
-
-### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
-
----
-
-### 📢 [Introducing OpenAI Voyager](https://openai.com/index/voyager)
-来源: OpenAI | 时间: 2026/12/21 22:00:00
-
----
-
 ### 📢 [Announcements](https://www.anthropic.com/news/announcements)
 来源: Anthropic News | 时间: 2026/12/21 08:00:00
 
@@ -109,6 +94,21 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
 来源: vLLM Blog | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
+来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
+
+---
+
+### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
+
+---
+
+### 📢 [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
