@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/23 09:08:47
+🕒 最后自动更新时间：2026/12/23 17:41:47
 
 ---
 
@@ -67,8 +67,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+
+---
+
 ### 📢 [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
 来源: LangChain Blog | 时间: 2026/12/22 01:50:40
+
+---
+
+### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
 
 ---
 
@@ -99,16 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
 来源: vLLM Blog | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Building a CLI for coding agents](https://www.langchain.com/blog/building-a-cli-for-coding-agents)
-来源: LangChain Blog | 时间: 2026/12/21 05:47:18
-
----
-
-### 📢 [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)
-来源: vLLM Blog | 时间: 2026/12/18 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
