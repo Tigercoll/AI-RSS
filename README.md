@@ -5,15 +5,45 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/24 02:50:04
+🕒 最后自动更新时间：2026/12/24 09:15:13
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
+来源: AWS ML Blog | 时间: 2026/12/24 07:54:25
+
+---
+
+### 📢 [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
+来源: AWS ML Blog | 时间: 2026/12/24 05:52:19
+
+---
+
+### 📢 [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
+来源: LangChain Blog | 时间: 2026/12/24 02:32:38
+
+---
+
+### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
+来源: LangChain Blog | 时间: 2026/12/24 02:18:54
+
+---
+
+### 📢 [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)
+来源: LangChain Blog | 时间: 2026/12/24 02:07:52
+
+---
+
 ### 📢 [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
 来源: AWS ML Blog | 时间: 2026/12/24 00:21:50
+
+---
+
+### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/23 08:58:55
 
 ---
 
@@ -29,16 +59,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)
 来源: AWS ML Blog | 时间: 2026/12/23 07:26:22
-
----
-
-### 📢 [From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/)
-来源: AWS ML Blog | 时间: 2026/12/23 07:03:22
-
----
-
-### 📢 [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/)
-来源: AWS ML Blog | 时间: 2026/12/23 06:45:37
 
 ---
 
@@ -67,11 +87,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
-
----
-
 ### 📢 [Announcements](https://www.anthropic.com/news/announcements)
 来源: Anthropic News | 时间: 2026/12/21 08:00:00
 
@@ -94,21 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
 来源: vLLM Blog | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
-来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
-
----
-
-### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
-来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
-
----
-
-### 📢 [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
-来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
