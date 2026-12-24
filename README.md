@@ -5,13 +5,28 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/24 17:57:36
+🕒 最后自动更新时间：2026/12/25 02:29:02
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+
+---
+
+### 📢 [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+
+---
+
+### 📢 [Monitor delivery health for Vercel Drains](https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains)
+来源: Vercel AI SDK | 时间: 2026/12/24 13:00:00
+
+---
+
 ### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
 
@@ -24,6 +39,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
 来源: AWS ML Blog | 时间: 2026/12/24 05:52:19
+
+---
+
+### 📢 [Vercel Drives are now accessible without a Sandbox](https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox)
+来源: Vercel AI SDK | 时间: 2026/12/24 04:52:00
 
 ---
 
@@ -89,26 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
 来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
-
----
-
-### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Policy](https://www.anthropic.com/news/policy)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
