@@ -5,13 +5,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/24 09:15:13
+🕒 最后自动更新时间：2026/12/24 17:57:36
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
+来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
+
+---
+
 ### 📢 [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
 来源: AWS ML Blog | 时间: 2026/12/24 07:54:25
 
@@ -52,13 +57,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
-来源: vLLM Blog | 时间: 2026/12/23 08:00:00
+### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
+来源: OpenAI | 时间: 2026/12/23 08:00:00
 
 ---
 
-### 📢 [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)
-来源: AWS ML Blog | 时间: 2026/12/23 07:26:22
+### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
+来源: vLLM Blog | 时间: 2026/12/23 08:00:00
 
 ---
 
@@ -77,13 +82,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
-来源: OpenAI | 时间: 2026/12/22 08:00:00
+### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
+来源: vLLM Blog | 时间: 2026/12/22 08:00:00
 
 ---
 
-### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
-来源: vLLM Blog | 时间: 2026/12/22 08:00:00
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+
+---
+
+### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
 
 ---
 
@@ -99,16 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
 来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter](https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5)
-来源: vLLM Blog | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
-来源: vLLM Blog | 时间: 2026/12/21 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
