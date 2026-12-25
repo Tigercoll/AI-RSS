@@ -5,33 +5,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/25 18:00:18
+🕒 最后自动更新时间：2026/12/26 02:30:10
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
-### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
-来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
-
----
-
-### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
-来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
-
----
-
-### 📢 [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents)
-来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
-
----
-
-### 📢 [Monitor delivery health for Vercel Drains](https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains)
-来源: Vercel AI SDK | 时间: 2026/12/24 13:00:00
-
----
-
 ### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
 
@@ -82,11 +62,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
-来源: vLLM Blog | 时间: 2026/12/23 08:00:00
-
----
-
 ### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
 来源: OpenAI | 时间: 2026/12/23 03:00:00
 
@@ -102,13 +77,38 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
-来源: vLLM Blog | 时间: 2026/12/22 08:00:00
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
 
 ---
 
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
+
+---
+
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Policy](https://www.anthropic.com/news/policy)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [How VLMs Learn to Parse: SFT, RL and Reward Design](https://www.llamaindex.ai/blog/training-how-vlms-learn-to-parse)
+来源: LlamaIndex Blog | 时间: 2026/12/20 08:00:00
+
+---
+
+### 📢 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
+来源: Hugging Face Blog | 时间: 2026/12/18 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
