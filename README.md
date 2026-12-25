@@ -5,13 +5,33 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/25 09:09:26
+🕒 最后自动更新时间：2026/12/25 18:00:18
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
+来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
+
+---
+
+### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+
+---
+
+### 📢 [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+
+---
+
+### 📢 [Monitor delivery health for Vercel Drains](https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains)
+来源: Vercel AI SDK | 时间: 2026/12/24 13:00:00
+
+---
+
 ### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
 
@@ -27,8 +47,28 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
+来源: LangChain Blog | 时间: 2026/12/24 02:32:38
+
+---
+
+### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
+来源: LangChain Blog | 时间: 2026/12/24 02:18:54
+
+---
+
+### 📢 [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)
+来源: LangChain Blog | 时间: 2026/12/24 02:07:52
+
+---
+
 ### 📢 [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
 来源: AWS ML Blog | 时间: 2026/12/24 00:21:50
+
+---
+
+### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
+来源: LangChain Blog | 时间: 2026/12/23 08:58:55
 
 ---
 
@@ -39,6 +79,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
+
+---
+
+### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
+来源: vLLM Blog | 时间: 2026/12/23 08:00:00
 
 ---
 
@@ -57,58 +102,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
+### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
+来源: vLLM Blog | 时间: 2026/12/22 08:00:00
 
 ---
 
-### 📢 [Policy](https://www.anthropic.com/news/policy)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
-来源: Hugging Face Blog | 时间: 2026/12/18 08:00:00
-
----
-
-### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
-来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
-
----
-
-### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
-来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
-
----
-
-### 📢 [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
-来源: Hugging Face Blog | 时间: 2026/12/17 08:00:00
-
----
-
-### 📢 [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
-来源: Google DeepMind | 时间: 2026/12/16 02:01:30
-
----
-
-### 📢 [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
-来源: Google DeepMind | 时间: 2026/12/16 01:53:30
-
----
-
-### 📢 [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
-来源: Google DeepMind | 时间: 2026/12/15 17:55:26
-
----
-
-### 📢 [Joint Statement Cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-来源: Anthropic News | 时间: 未知时间
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
 
 ---
 <!-- END_LIVE_FEEDS -->
