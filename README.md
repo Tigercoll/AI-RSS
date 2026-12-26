@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/27 01:30:28
+🕒 最后自动更新时间：2026/12/27 05:32:09
 
 ---
 
@@ -42,6 +42,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
+来源: vLLM Blog | 时间: 2026/12/23 08:00:00
+
+---
+
 ### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
 来源: OpenAI | 时间: 2026/12/23 03:00:00
 
@@ -54,6 +59,21 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
 来源: OpenAI | 时间: 2026/12/22 20:00:00
+
+---
+
+### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
+来源: vLLM Blog | 时间: 2026/12/22 08:00:00
+
+---
+
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+
+---
+
+### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
 
 ---
 
@@ -72,23 +92,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
-来源: Google DeepMind | 时间: 2026/12/16 02:01:30
+### 📢 [Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter](https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5)
+来源: vLLM Blog | 时间: 2026/12/21 08:00:00
 
 ---
 
-### 📢 [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
-来源: Google DeepMind | 时间: 2026/12/16 01:53:30
+### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
+来源: vLLM Blog | 时间: 2026/12/21 08:00:00
 
 ---
 
-### 📢 [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
-来源: Google DeepMind | 时间: 2026/12/15 17:55:26
+### 📢 [How VLMs Learn to Parse: SFT, RL and Reward Design](https://www.llamaindex.ai/blog/training-how-vlms-learn-to-parse)
+来源: LlamaIndex Blog | 时间: 2026/12/20 08:00:00
 
 ---
 
-### 📢 [Joint Statement Cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-来源: Anthropic News | 时间: 未知时间
+### 📢 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
+来源: Hugging Face Blog | 时间: 2026/12/18 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
