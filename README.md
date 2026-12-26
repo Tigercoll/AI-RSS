@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/26 02:30:10
+🕒 最后自动更新时间：2026/12/26 08:59:22
 
 ---
 
@@ -27,28 +27,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
-来源: LangChain Blog | 时间: 2026/12/24 02:32:38
-
----
-
-### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
-来源: LangChain Blog | 时间: 2026/12/24 02:18:54
-
----
-
-### 📢 [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)
-来源: LangChain Blog | 时间: 2026/12/24 02:07:52
-
----
-
 ### 📢 [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
 来源: AWS ML Blog | 时间: 2026/12/24 00:21:50
-
----
-
-### 📢 [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents)
-来源: LangChain Blog | 时间: 2026/12/23 08:58:55
 
 ---
 
@@ -59,6 +39,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
+
+---
+
+### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
+来源: vLLM Blog | 时间: 2026/12/23 08:00:00
 
 ---
 
@@ -77,13 +62,13 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
+来源: vLLM Blog | 时间: 2026/12/22 08:00:00
 
 ---
 
-### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
 
 ---
 
@@ -102,13 +87,28 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How VLMs Learn to Parse: SFT, RL and Reward Design](https://www.llamaindex.ai/blog/training-how-vlms-learn-to-parse)
-来源: LlamaIndex Blog | 时间: 2026/12/20 08:00:00
+### 📢 [Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter](https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5)
+来源: vLLM Blog | 时间: 2026/12/21 08:00:00
 
 ---
 
-### 📢 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
-来源: Hugging Face Blog | 时间: 2026/12/18 08:00:00
+### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
+来源: vLLM Blog | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
+来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
+
+---
+
+### 📢 [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/18 02:54:41
+
+---
+
+### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
 
 ---
 <!-- END_LIVE_FEEDS -->
