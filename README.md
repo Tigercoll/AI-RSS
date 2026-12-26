@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/26 17:33:46
+🕒 最后自动更新时间：2026/12/27 01:30:28
 
 ---
 
@@ -27,46 +27,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/25 08:00:00
-
----
-
-### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
-来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
-
----
-
-### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
-来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
-
----
-
-### 📢 [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents)
-来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
-
----
-
-### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
-来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
-
----
-
-### 📢 [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
-来源: AWS ML Blog | 时间: 2026/12/24 07:54:25
-
----
-
-### 📢 [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
-来源: AWS ML Blog | 时间: 2026/12/24 05:52:19
-
----
-
-### 📢 [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
-来源: AWS ML Blog | 时间: 2026/12/24 00:21:50
-
----
-
 ### 📢 [How to Build a Company Coding Agent with LangSmith](https://www.langchain.com/blog/how-to-build-a-company-coding-agent)
 来源: LangChain Blog | 时间: 2026/12/23 10:13:07
 
@@ -79,11 +39,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
-
----
-
-### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
-来源: vLLM Blog | 时间: 2026/12/23 08:00:00
 
 ---
 
@@ -102,13 +57,38 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
-来源: vLLM Blog | 时间: 2026/12/22 08:00:00
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
 
 ---
 
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+### 📢 [Policy](https://www.anthropic.com/news/policy)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+来源: Google DeepMind | 时间: 2026/12/16 02:01:30
+
+---
+
+### 📢 [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+来源: Google DeepMind | 时间: 2026/12/16 01:53:30
+
+---
+
+### 📢 [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+来源: Google DeepMind | 时间: 2026/12/15 17:55:26
+
+---
+
+### 📢 [Joint Statement Cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+来源: Anthropic News | 时间: 未知时间
 
 ---
 <!-- END_LIVE_FEEDS -->
