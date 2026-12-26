@@ -5,13 +5,48 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/26 08:59:22
+🕒 最后自动更新时间：2026/12/26 17:33:46
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
+来源: LangChain Blog | 时间: 2026/12/26 08:14:05
+
+---
+
+### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
+来源: LangChain Blog | 时间: 2026/12/26 08:14:05
+
+---
+
+### 📢 [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)
+来源: LangChain Blog | 时间: 2026/12/26 08:14:05
+
+---
+
+### 📢 [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/25 08:00:00
+
+---
+
+### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
+来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
+
+---
+
+### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+
+---
+
+### 📢 [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+
+---
+
 ### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
 
@@ -29,6 +64,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
 来源: AWS ML Blog | 时间: 2026/12/24 00:21:50
+
+---
+
+### 📢 [How to Build a Company Coding Agent with LangSmith](https://www.langchain.com/blog/how-to-build-a-company-coding-agent)
+来源: LangChain Blog | 时间: 2026/12/23 10:13:07
 
 ---
 
@@ -69,46 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
 来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Policy](https://www.anthropic.com/news/policy)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter](https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5)
-来源: vLLM Blog | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)
-来源: vLLM Blog | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
-来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
-
----
-
-### 📢 [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)
-来源: NVIDIA Developer Blog | 时间: 2026/12/18 02:54:41
-
----
-
-### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
-来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
 
 ---
 <!-- END_LIVE_FEEDS -->
