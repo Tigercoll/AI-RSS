@@ -5,13 +5,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/27 20:52:31
+🕒 最后自动更新时间：2026/12/28 03:30:01
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+来源: Google DeepMind | 时间: 2026/12/27 22:50:31
+
+---
+
+### 📢 [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/27 07:44:00
+
+---
+
 ### 📢 [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
 来源: LangChain Blog | 时间: 2026/12/26 08:14:05
 
@@ -24,6 +34,21 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)
 来源: LangChain Blog | 时间: 2026/12/26 08:14:05
+
+---
+
+### 📢 [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/25 08:00:00
+
+---
+
+### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
+来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
+
+---
+
+### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
 
 ---
 
@@ -84,31 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
 来源: vLLM Blog | 时间: 2026/12/22 08:00:00
-
----
-
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
-
----
-
-### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Policy](https://www.anthropic.com/news/policy)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
