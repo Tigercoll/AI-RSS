@@ -5,13 +5,43 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/28 18:59:16
+🕒 最后自动更新时间：2026/12/29 06:09:47
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model](https://vllm.ai/blog/2026-12-29-magi2-day0)
+来源: vLLM Blog | 时间: 2026/12/29 08:00:00
+
+---
+
+### 📢 [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/)
+来源: AWS ML Blog | 时间: 2026/12/29 02:05:17
+
+---
+
+### 📢 [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/)
+来源: AWS ML Blog | 时间: 2026/12/29 01:08:11
+
+---
+
+### 📢 [Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/)
+来源: AWS ML Blog | 时间: 2026/12/29 00:30:45
+
+---
+
+### 📢 [From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution](https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin)
+来源: vLLM Blog | 时间: 2026/12/28 08:00:00
+
+---
+
+### 📢 [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/27 07:44:00
+
+---
+
 ### 📢 [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
 来源: LangChain Blog | 时间: 2026/12/26 08:14:05
 
@@ -27,23 +57,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/25 08:00:00
+
+---
+
+### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
+来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
+
+---
+
+### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
+来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+
+---
+
 ### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
-
----
-
-### 📢 [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
-来源: AWS ML Blog | 时间: 2026/12/24 07:54:25
-
----
-
-### 📢 [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
-来源: AWS ML Blog | 时间: 2026/12/24 05:52:19
-
----
-
-### 📢 [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
-来源: AWS ML Blog | 时间: 2026/12/24 00:21:50
 
 ---
 
@@ -79,36 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
 来源: OpenAI | 时间: 2026/12/22 20:00:00
-
----
-
-### 📢 [Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)
-来源: vLLM Blog | 时间: 2026/12/22 08:00:00
-
----
-
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
-
----
-
-### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Policy](https://www.anthropic.com/news/policy)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
-
----
-
-### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
