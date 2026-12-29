@@ -5,14 +5,29 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/29 06:09:47
+🕒 最后自动更新时间：2026/12/29 14:29:29
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines)
+来源: LangChain Blog | 时间: 2026/12/29 11:13:37
+
+---
+
+### 📢 [Eval Engineering Skill: Build Evals From Repo Context and Traces](https://www.langchain.com/blog/towards-automating-eval-engineering)
+来源: LangChain Blog | 时间: 2026/12/29 11:12:48
+
+---
+
 ### 📢 [MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model](https://vllm.ai/blog/2026-12-29-magi2-day0)
+来源: vLLM Blog | 时间: 2026/12/29 08:00:00
+
+---
+
+### 📢 [vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms](https://vllm.ai/blog/2026-12-29-vime-v0-4-0)
 来源: vLLM Blog | 时间: 2026/12/29 08:00:00
 
 ---
@@ -37,6 +52,16 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
+来源: vLLM Blog | 时间: 2026/12/28 08:00:00
+
+---
+
+### 📢 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+来源: Google DeepMind | 时间: 2026/12/27 22:50:31
+
+---
+
 ### 📢 [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
 来源: Vercel AI SDK | 时间: 2026/12/27 07:44:00
 
@@ -48,11 +73,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 ---
 
 ### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
-来源: LangChain Blog | 时间: 2026/12/26 08:14:05
-
----
-
-### 📢 [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)
 来源: LangChain Blog | 时间: 2026/12/26 08:14:05
 
 ---
@@ -77,11 +97,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [How to Build a Company Coding Agent with LangSmith](https://www.langchain.com/blog/how-to-build-a-company-coding-agent)
-来源: LangChain Blog | 时间: 2026/12/23 10:13:07
-
----
-
 ### 📢 [Animating worlds](https://openai.com/index/animating-worlds)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
 
@@ -92,23 +107,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)
-来源: vLLM Blog | 时间: 2026/12/23 08:00:00
-
----
-
 ### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
 来源: OpenAI | 时间: 2026/12/23 03:00:00
-
----
-
-### 📢 [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
-来源: Google DeepMind | 时间: 2026/12/22 22:02:46
-
----
-
-### 📢 [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
-来源: OpenAI | 时间: 2026/12/22 20:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
