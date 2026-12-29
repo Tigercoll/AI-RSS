@@ -5,13 +5,28 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/29 14:29:29
+🕒 最后自动更新时间：2026/12/30 01:00:25
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
+来源: AWS ML Blog | 时间: 2026/12/30 00:52:04
+
+---
+
+### 📢 [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/)
+来源: AWS ML Blog | 时间: 2026/12/30 00:50:05
+
+---
+
+### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
+来源: LangChain Blog | 时间: 2026/12/30 00:00:02
+
+---
+
 ### 📢 [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines)
 来源: LangChain Blog | 时间: 2026/12/29 11:13:37
 
@@ -23,6 +38,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 ---
 
 ### 📢 [MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model](https://vllm.ai/blog/2026-12-29-magi2-day0)
+来源: vLLM Blog | 时间: 2026/12/29 08:00:00
+
+---
+
+### 📢 [Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni](https://vllm.ai/blog/2026-12-29-minicpm-o-5-5)
 来源: vLLM Blog | 时间: 2026/12/29 08:00:00
 
 ---
@@ -42,17 +62,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/)
-来源: AWS ML Blog | 时间: 2026/12/29 00:30:45
-
----
-
 ### 📢 [From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution](https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin)
-来源: vLLM Blog | 时间: 2026/12/28 08:00:00
-
----
-
-### 📢 [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
 来源: vLLM Blog | 时间: 2026/12/28 08:00:00
 
 ---
@@ -72,11 +82,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
-来源: LangChain Blog | 时间: 2026/12/26 08:14:05
-
----
-
 ### 📢 [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
 来源: Vercel AI SDK | 时间: 2026/12/25 08:00:00
 
@@ -89,11 +94,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
 来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
-
----
-
-### 📢 [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
-来源: AWS ML Blog | 时间: 2026/12/24 09:38:04
 
 ---
 
