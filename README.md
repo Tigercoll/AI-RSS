@@ -5,13 +5,38 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/30 01:00:25
+🕒 最后自动更新时间：2026/12/30 07:15:42
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation](https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu)
+来源: vLLM Blog | 时间: 2026/12/30 08:00:00
+
+---
+
+### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
+来源: LangChain Blog | 时间: 2026/12/30 04:05:45
+
+---
+
+### 📢 [From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/)
+来源: PyTorch Blog | 时间: 2026/12/30 01:55:00
+
+---
+
+### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
+来源: LangChain Blog | 时间: 2026/12/30 01:45:37
+
+---
+
+### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
+来源: LangChain Blog | 时间: 2026/12/30 01:40:51
+
+---
+
 ### 📢 [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
 来源: AWS ML Blog | 时间: 2026/12/30 00:52:04
 
@@ -22,18 +47,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
-来源: LangChain Blog | 时间: 2026/12/30 00:00:02
-
----
-
 ### 📢 [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines)
 来源: LangChain Blog | 时间: 2026/12/29 11:13:37
-
----
-
-### 📢 [Eval Engineering Skill: Build Evals From Repo Context and Traces](https://www.langchain.com/blog/towards-automating-eval-engineering)
-来源: LangChain Blog | 时间: 2026/12/29 11:12:48
 
 ---
 
@@ -62,11 +77,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution](https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin)
-来源: vLLM Blog | 时间: 2026/12/28 08:00:00
-
----
-
 ### 📢 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 来源: Google DeepMind | 时间: 2026/12/27 22:50:31
 
@@ -74,11 +84,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
 来源: Vercel AI SDK | 时间: 2026/12/27 07:44:00
-
----
-
-### 📢 [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
-来源: LangChain Blog | 时间: 2026/12/26 08:14:05
 
 ---
 
@@ -104,11 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
-
----
-
-### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
-来源: OpenAI | 时间: 2026/12/23 03:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
