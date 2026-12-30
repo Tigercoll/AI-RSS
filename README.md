@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/30 13:35:39
+🕒 最后自动更新时间：2026/12/30 21:52:47
 
 ---
 
@@ -17,26 +17,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
-来源: LangChain Blog | 时间: 2026/12/30 04:05:45
-
----
-
-### 📢 [From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/)
-来源: PyTorch Blog | 时间: 2026/12/30 01:55:00
-
----
-
-### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
-来源: LangChain Blog | 时间: 2026/12/30 01:45:37
-
----
-
-### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
-来源: LangChain Blog | 时间: 2026/12/30 01:40:51
-
----
-
 ### 📢 [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
 来源: AWS ML Blog | 时间: 2026/12/30 00:52:04
 
@@ -44,11 +24,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/30 00:50:05
-
----
-
-### 📢 [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines)
-来源: LangChain Blog | 时间: 2026/12/29 11:13:37
 
 ---
 
@@ -77,31 +52,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
-来源: Google DeepMind | 时间: 2026/12/27 22:50:31
-
----
-
-### 📢 [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/27 07:44:00
-
----
-
-### 📢 [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
-来源: Vercel AI SDK | 时间: 2026/12/25 08:00:00
-
----
-
-### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
-来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
-
----
-
-### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
-来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
-
----
-
 ### 📢 [Animating worlds](https://openai.com/index/animating-worlds)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
 
@@ -109,6 +59,56 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
+
+---
+
+### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
+来源: OpenAI | 时间: 2026/12/23 03:00:00
+
+---
+
+### 📢 [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+来源: Google DeepMind | 时间: 2026/12/22 22:02:46
+
+---
+
+### 📢 [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
+来源: OpenAI | 时间: 2026/12/22 20:00:00
+
+---
+
+### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
+
+---
+
+### 📢 [Announcements](https://www.anthropic.com/news/announcements)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Policy](https://www.anthropic.com/news/policy)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+来源: Anthropic News | 时间: 2026/12/21 08:00:00
+
+---
+
+### 📢 [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
+来源: Hugging Face Blog | 时间: 2026/12/18 03:24:18
+
+---
+
+### 📢 [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)
+来源: NVIDIA Developer Blog | 时间: 2026/12/18 02:54:41
+
+---
+
+### 📢 [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+来源: Hugging Face Blog | 时间: 2026/12/18 01:52:43
 
 ---
 <!-- END_LIVE_FEEDS -->
