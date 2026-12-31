@@ -5,13 +5,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/31 05:07:52
+🕒 最后自动更新时间：2026/12/31 13:38:05
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
+来源: AWS ML Blog | 时间: 2026/12/31 07:30:18
+
+---
+
+### 📢 [Kimi K3.2 Flash now available on Audited ZDR in AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/31 07:23:00
+
+---
+
 ### 📢 [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/)
 来源: AWS ML Blog | 时间: 2026/12/31 03:26:23
 
@@ -19,11 +29,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
 来源: LangChain Blog | 时间: 2026/12/31 02:09:04
-
----
-
-### 📢 [Faster Muse Spark Open decoding on AMD MI350X with TLX kernels](https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/)
-来源: PyTorch Blog | 时间: 2026/12/31 01:00:07
 
 ---
 
@@ -42,11 +47,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/)
-来源: PyTorch Blog | 时间: 2026/12/30 01:55:00
-
----
-
 ### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
 来源: LangChain Blog | 时间: 2026/12/30 01:45:37
 
@@ -54,11 +54,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
 来源: LangChain Blog | 时间: 2026/12/30 01:40:51
-
----
-
-### 📢 [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
-来源: AWS ML Blog | 时间: 2026/12/30 00:52:04
 
 ---
 
@@ -82,11 +77,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
-来源: Google DeepMind | 时间: 2026/12/27 22:50:31
-
----
-
 ### 📢 [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
 来源: Vercel AI SDK | 时间: 2026/12/27 07:44:00
 
@@ -102,13 +92,23 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel)
-来源: Vercel AI SDK | 时间: 2026/12/24 15:00:00
+### 📢 [Animating worlds](https://openai.com/index/animating-worlds)
+来源: OpenAI | 时间: 2026/12/23 08:00:00
 
 ---
 
-### 📢 [Animating worlds](https://openai.com/index/animating-worlds)
+### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 来源: OpenAI | 时间: 2026/12/23 08:00:00
+
+---
+
+### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
+来源: OpenAI | 时间: 2026/12/23 03:00:00
+
+---
+
+### 📢 [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+来源: Google DeepMind | 时间: 2026/12/22 22:02:46
 
 ---
 <!-- END_LIVE_FEEDS -->
