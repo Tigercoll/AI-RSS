@@ -5,15 +5,25 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2026/12/31 22:05:14
+🕒 最后自动更新时间：2027/1/1 05:15:34
 
 ---
 
 ## 📅 实时 AI 技术看板 (Live Dashboard)
 
 <!-- START_LIVE_FEEDS -->
+### 📢 [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/)
+来源: AWS ML Blog | 时间: 2027/1/1 01:56:15
+
+---
+
 ### 📢 [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
 来源: AWS ML Blog | 时间: 2026/12/31 07:30:18
+
+---
+
+### 📢 [Kimi K3.2 Flash now available on Audited ZDR in AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/31 07:23:00
 
 ---
 
@@ -27,18 +37,28 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
+### 📢 [Faster Muse Spark Open decoding on AMD MI350X with TLX kernels](https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/)
+来源: PyTorch Blog | 时间: 2026/12/31 01:00:07
+
+---
+
 ### 📢 [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)
 来源: AWS ML Blog | 时间: 2026/12/31 00:32:47
 
 ---
 
-### 📢 [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/)
-来源: AWS ML Blog | 时间: 2026/12/31 00:30:52
+### 📢 [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
+来源: Hugging Face Blog | 时间: 2026/12/30 08:00:00
 
 ---
 
 ### 📢 [Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation](https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu)
 来源: vLLM Blog | 时间: 2026/12/30 08:00:00
+
+---
+
+### 📢 [From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/)
+来源: PyTorch Blog | 时间: 2026/12/30 01:55:00
 
 ---
 
@@ -77,38 +97,18 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Animating worlds](https://openai.com/index/animating-worlds)
-来源: OpenAI | 时间: 2026/12/23 08:00:00
+### 📢 [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/27 07:44:00
 
 ---
 
-### 📢 [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
-来源: OpenAI | 时间: 2026/12/23 08:00:00
+### 📢 [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
+来源: Vercel AI SDK | 时间: 2026/12/25 08:00:00
 
 ---
 
-### 📢 [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
-来源: OpenAI | 时间: 2026/12/23 03:00:00
-
----
-
-### 📢 [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
-来源: Google DeepMind | 时间: 2026/12/22 22:02:46
-
----
-
-### 📢 [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
-来源: OpenAI | 时间: 2026/12/22 20:00:00
-
----
-
-### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
-
----
-
-### 📢 [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-来源: Hugging Face Blog | 时间: 2026/12/22 01:08:49
+### 📢 [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)
+来源: Vercel AI SDK | 时间: 2026/12/25 03:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
