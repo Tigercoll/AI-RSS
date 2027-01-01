@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2027/1/1 05:15:34
+🕒 最后自动更新时间：2027/1/1 13:56:31
 
 ---
 
@@ -14,6 +14,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- START_LIVE_FEEDS -->
 ### 📢 [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/)
 来源: AWS ML Blog | 时间: 2027/1/1 01:56:15
+
+---
+
+### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
+来源: LangChain Blog | 时间: 2026/12/31 08:55:54
 
 ---
 
@@ -32,11 +37,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
-来源: LangChain Blog | 时间: 2026/12/31 02:09:04
-
----
-
 ### 📢 [Faster Muse Spark Open decoding on AMD MI350X with TLX kernels](https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/)
 来源: PyTorch Blog | 时间: 2026/12/31 01:00:07
 
@@ -44,6 +44,16 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)
 来源: AWS ML Blog | 时间: 2026/12/31 00:32:47
+
+---
+
+### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
+来源: LangChain Blog | 时间: 2026/12/30 20:42:16
+
+---
+
+### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
+来源: LangChain Blog | 时间: 2026/12/30 20:42:16
 
 ---
 
@@ -62,18 +72,8 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores)
-来源: LangChain Blog | 时间: 2026/12/30 01:45:37
-
----
-
-### 📢 [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
-来源: LangChain Blog | 时间: 2026/12/30 01:40:51
-
----
-
 ### 📢 [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines)
-来源: LangChain Blog | 时间: 2026/12/29 11:13:37
+来源: LangChain Blog | 时间: 2026/12/29 23:15:21
 
 ---
 
