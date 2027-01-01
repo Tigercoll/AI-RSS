@@ -5,7 +5,7 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 <!-- END_PROJECT_INTRO -->
 
 👉 **[🌐 点击这里进入独立阅读主页](https://tigercoll.github.io/AI-RSS/)**  
-🕒 最后自动更新时间：2027/1/1 22:48:25
+🕒 最后自动更新时间：2027/1/2 05:37:49
 
 ---
 
@@ -19,6 +19,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)
 来源: LangChain Blog | 时间: 2026/12/31 08:55:54
+
+---
+
+### 📢 [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
+来源: Hugging Face Blog | 时间: 2026/12/31 08:00:00
 
 ---
 
@@ -47,11 +52,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ---
 
-### 📢 [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
-来源: Hugging Face Blog | 时间: 2026/12/30 08:00:00
-
----
-
 ### 📢 [Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation](https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu)
 来源: vLLM Blog | 时间: 2026/12/30 08:00:00
 
@@ -74,6 +74,11 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms](https://vllm.ai/blog/2026-12-29-vime-v0-4-0)
 来源: vLLM Blog | 时间: 2026/12/29 08:00:00
+
+---
+
+### 📢 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+来源: Google DeepMind | 时间: 2026/12/27 22:50:31
 
 ---
 
@@ -104,11 +109,6 @@ AI-RSS 聚合全球主流 AI 官方博客与技术文章源，自动抓取模型
 
 ### 📢 [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
 来源: Hugging Face Blog | 时间: 2026/12/22 02:12:39
-
----
-
-### 📢 [Announcements](https://www.anthropic.com/news/announcements)
-来源: Anthropic News | 时间: 2026/12/21 08:00:00
 
 ---
 <!-- END_LIVE_FEEDS -->
